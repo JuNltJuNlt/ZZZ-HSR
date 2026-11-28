@@ -200,7 +200,6 @@ const renderNormalizeToggle = () => {
         });
         panelEl.appendChild(normalizeEl);
     }
-    // 每次只同步状态，不重建
     normalizeEl.querySelector("input").checked = normalizeMode;
 
     // ---- 显示绝境 ----
@@ -831,7 +830,7 @@ const renderCharts = () => {
         }
     });
 
-    // 这两个图始终复用实例，仅更新数据
+    // 这两个图始终复用实例，仅更新数据（保留 dataZoom）
     renderLineChart("chart", getChartTitle(text.chartTotalTitle), [{ name: "总血量", color: "#cc0000", data: totalData }], labels);
     renderLineChart("bossChart", getChartTitle(text.chartBossTitle), [
         { name: text.stageLabels[0], color: "#cc0000", data: bossData[0] },
@@ -851,7 +850,7 @@ const renderCharts = () => {
             finalChartContainer.style.margin = "0";
             finalChartContainer.style.padding = "0";
         }
-        // 注意：不 dispose，保留实例，下次打开可直接复用
+        // 不 dispose，保留实例，下次打开可直接复用
         finalChartVisibleLast = false;
         return;
     }
@@ -912,6 +911,7 @@ const renderCharts = () => {
     }
 };
 
+// ---- 关键修改：保留 dataZoom 缩放状态，不用 notMerge=true 全量重置 ----
 const renderLineChart = (targetId, title, seriesData, labels) => {
     const chartElement = byId(targetId);
     if (!chartElement || !seriesData.length || !window.echarts) return;
@@ -926,8 +926,14 @@ const renderLineChart = (targetId, title, seriesData, labels) => {
     else if (targetId === "bossChart") currentInstance = bossChartInstance;
     else currentInstance = finalChartInstance;
 
+    // 实例已存在：只更新数据，保留当前 dataZoom 缩放
     if (currentInstance && !currentInstance.isDisposed()) {
         currentInstance.resize();
+
+        const currentOption = currentInstance.getOption();
+        const currentStart = currentOption?.dataZoom?.[0]?.start ?? 0;
+        const currentEnd = currentOption?.dataZoom?.[0]?.end ?? 100;
+
         currentInstance.setOption({
             title: { text: title, subtext: text.chartSubtitle, left: "center", textStyle: { color: "#000" }, subtextStyle: { color: "#2545ba" }, top: "8%" },
             tooltip: { trigger: "axis" },
@@ -937,11 +943,12 @@ const renderLineChart = (targetId, title, seriesData, labels) => {
             yAxis: { type: "value" },
             legend: { data: seriesData.map(s => s.name), top: "16%" },
             series: seriesData.map(s => ({ name: s.name, type: "line", data: s.data, lineStyle: { color: s.color }, itemStyle: { color: s.color } })),
-            dataZoom: [{ type: "slider", start: 0, end: 100 }],
-        }, true);
+            dataZoom: [{ type: "slider", start: currentStart, end: currentEnd }],
+        }, { replaceMerge: ['series'] });
         return;
     }
 
+    // 实例不存在：初始化
     const newInstance = window.echarts.init(chartElement);
     if (targetId === "chart") chartInstance = newInstance;
     else if (targetId === "bossChart") bossChartInstance = newInstance;
