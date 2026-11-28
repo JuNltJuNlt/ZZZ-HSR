@@ -152,7 +152,7 @@ const renderNormalizeToggle = () => {
     if (!contentEl) return;
     contentEl.style.position = "relative";
 
-    // 容器：容纳两个开关，右上角纵向排列
+    // 容器：容纳两个开关，右上角纵向排列（只创建一次）
     let panelEl = document.getElementById("togglePanel");
     if (!panelEl) {
         panelEl = create("div", {
@@ -188,7 +188,7 @@ const renderNormalizeToggle = () => {
             children: [
                 create("span", { text: "低防血量归一", style: { fontWeight: "normal" } }),
                 create("input", {
-                    attrs: { type: "checkbox", checked: normalizeMode },
+                    attrs: { type: "checkbox" },
                     style: { cursor: "pointer", width: "20px", height: "20px" },
                 }),
             ],
@@ -199,9 +199,9 @@ const renderNormalizeToggle = () => {
             render();
         });
         panelEl.appendChild(normalizeEl);
-    } else {
-        normalizeEl.querySelector("input").checked = normalizeMode;
     }
+    // 每次只同步状态，不重建
+    normalizeEl.querySelector("input").checked = normalizeMode;
 
     // ---- 显示绝境 ----
     let finalEl = document.getElementById("finalToggle");
@@ -220,7 +220,7 @@ const renderNormalizeToggle = () => {
             children: [
                 create("span", { text: "显示绝境", style: { fontWeight: "normal" } }),
                 create("input", {
-                    attrs: { type: "checkbox", checked: showFinal },
+                    attrs: { type: "checkbox" },
                     style: { cursor: "pointer", width: "20px", height: "20px" },
                 }),
             ],
@@ -231,9 +231,8 @@ const renderNormalizeToggle = () => {
             render();
         });
         panelEl.appendChild(finalEl);
-    } else {
-        finalEl.querySelector("input").checked = showFinal;
     }
+    finalEl.querySelector("input").checked = showFinal;
 };
 
 const renderElementIcons = (elements = [], className = "elem_") =>
@@ -639,10 +638,9 @@ const renderFinalSection = () => {
     const container = document.getElementById("finalSection");
     if (!container) return;
 
-    // 未开启显示绝境：全部隐藏
+    // 未开启显示绝境：只隐藏，不清空、不重建
     if (!showFinal) {
         container.style.display = "none";
-        container.replaceChildren();
         return;
     }
 
@@ -853,7 +851,7 @@ const renderCharts = () => {
             finalChartContainer.style.margin = "0";
             finalChartContainer.style.padding = "0";
         }
-        disposeFinalChart();
+        // 注意：不 dispose，保留实例，下次打开可直接复用
         finalChartVisibleLast = false;
         return;
     }
@@ -871,7 +869,7 @@ const renderCharts = () => {
             finalChartContainer.style.margin = "0";
             finalChartContainer.style.padding = "0";
         }
-        disposeFinalChart();
+        // 不 dispose
         return;
     }
 
@@ -888,6 +886,7 @@ const renderCharts = () => {
         finalChartContainer.style.padding = "";
     }
 
+    // 仅在从“不可见”变为“可见”时销毁旧实例
     if (!wasVisible) {
         disposeFinalChart();
     }
