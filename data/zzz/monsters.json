@@ -1950,6 +1950,46 @@
             "stun": 3750,
             "weakness": ["火"],
             "resistance": ["物理"]
+        },
+        {
+            "name":"自律强袭单位·「阔步者」",
+            "type": "S",
+            "category": 4,
+            "stun": 3750,
+            "weakness": ["电","风"],
+            "resistance": [""]
+        },
+        {
+            "name":"异构·「变节者」",
+            "type": "A",
+            "category": 5,
+            "stun": 0,
+            "weakness": [],
+            "resistance": []
+        },
+        {
+            "name":"异构·魔神黄金邦布",
+            "type": "A",
+            "category": 5,
+            "stun": 0,
+            "weakness": [],
+            "resistance": []
+        },
+        {
+            "name":"异构·以太异体·特里薇亚",
+            "type": "S",
+            "category": 1,
+            "stun": 3750,
+            "weakness": [],
+            "resistance": []
+        },
+        {
+            "name": "「真理号」",
+            "type": "S",
+            "category": 5,
+            "stun": 4312,
+            "weakness": ["电","风"],
+            "resistance": []
         }
     ]
 }
