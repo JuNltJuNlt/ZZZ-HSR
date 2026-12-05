@@ -593,7 +593,7 @@
                 "attribute_infliction": 0.0
               }
             },
-            "31553": {
+            "31554": {
               "id": 20036,
               "name": "蜕生·城防戍卫布",
               "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_CorruptedBattleMecha.png",
@@ -606,10 +606,10 @@
                 "wind": 1
               },
               "stats": {
-                "hp": 5490266.796,
-                "attack": 3400.9090909090905,
+                "hp": 5686929.4229999995,
+                "attack": 3899.3181818181815,
                 "defence": 857.5200000000001,
-                "stun": 10821.18,
+                "stun": 12273.48,
                 "attribute_infliction": 0.0
               }
             },
@@ -804,7 +804,7 @@
         },
         "62001672": {
           "title": "TBD",
-          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害提升40%。\n· <color=#FFFFFF>[强攻]</color>特性的代理人攻击命中敌人时，无视其20%的<color=#2EB6FF>电属性伤害抗性</color>和20%的<color=#A6C5FD>风属性伤害抗性</color>。"
+          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害提升40%。\n· <color=#FFFFFF>[强攻]</color>特性的代理人攻击命中敌人时，无视其20%的<color=#F0D12B>物理伤害抗性</color>和20%的<color=#A6C5FD>风属性伤害抗性</color>。"
         },
         "62001673": {
           "title": "TBD",
@@ -886,21 +886,21 @@
                 "attribute_infliction": 0.0
               }
             },
-            "31072": {
-              "id": 930172,
-              "name": "赫斯克龙",
-              "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_Huskron.png",
+            "31098": {
+              "id": 930174,
+              "name": "颂礼赞者",
+              "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_HymnistWar.png",
               "element": {
                 "ice": 0,
                 "fire": 1,
                 "electric": 0,
-                "ether": 1,
-                "physical": 0,
+                "ether": 0,
+                "physical": 1,
                 "wind": 0
               },
               "stats": {
-                "hp": 1036926.8999999999,
-                "attack": 1760.727272727273,
+                "hp": 1481005.3499999999,
+                "attack": 1931.909090909091,
                 "defence": 635.2,
                 "stun": 2326.5,
                 "attribute_infliction": 0.0
@@ -950,7 +950,7 @@
       "layer_buff": {
         "62001672": {
           "title": "TBD",
-          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害提升40%。\n· <color=#FFFFFF>[强攻]</color>特性的代理人攻击命中敌人时，无视其20%的<color=#2EB6FF>电属性伤害抗性</color>和20%的<color=#A6C5FD>风属性伤害抗性</color>。"
+          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害提升40%。\n· <color=#FFFFFF>[强攻]</color>特性的代理人攻击命中敌人时，无视其20%的<color=#F0D12B>物理伤害抗性</color>和20%的<color=#A6C5FD>风属性伤害抗性</color>。"
         },
         "62001001": {
           "title": "",
@@ -964,25 +964,25 @@
       "child": [],
       "layer_room": {
         "62067052": {
-          "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HACMecha.png",
+          "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_MiasmaJaneSlime.png",
           "monster_list": {
-            "31721": {
-              "id": 30055,
-              "name": "「征服者」",
-              "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_HACMecha.png",
+            "31122": {
+              "id": 930175,
+              "name": "秽蚀·简",
+              "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_MiasmaJaneSlime.png",
               "element": {
                 "ice": 0,
                 "fire": 0,
-                "electric": 1,
-                "ether": 0,
-                "physical": -1,
+                "electric": 0,
+                "ether": -1,
+                "physical": 1,
                 "wind": 1
               },
               "stats": {
-                "hp": 61652569.13999999,
-                "attack": 2469.909090909091,
+                "hp": 58750562.339999996,
+                "attack": 3521.454545454546,
                 "defence": 952.8000000000001,
-                "stun": 17585.05,
+                "stun": 14327.95,
                 "attribute_infliction": 0.0
               }
             },
@@ -1048,11 +1048,11 @@
             }
           },
           "monster_weakness": {
-            "203": "电属性",
+            "200": "物理",
             "204": "风属性"
           },
           "monster_resistance": {
-            "200": "物理"
+            "205": "以太"
           },
           "waves_num": 3
         }
