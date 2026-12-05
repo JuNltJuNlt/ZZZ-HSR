@@ -49,20 +49,6 @@
           ],
           "resistance": [],
           "type": "S"
-        },
-        {
-          "name": "",
-          "hp": 32274908,
-          "defense": 953,
-          "stun": 19007,
-          "number": 1,
-          "hp_ratio_sum": 1,
-          "weakness": [
-            "电",
-            "风"
-          ],
-          "resistance": [],
-          "type": "S"
         }
       ],
       "weakness": [],
@@ -92,17 +78,17 @@
         }
       },
       "selectable_buff": {
-        "buff_69015101": {
-          "title": "淬火",
-          "desc": "· <color=#FFFFFF>[锋御]</color>特性代理人的防御力<color=#2BAD00>提升7.5%</color>，<color=#FF5521>火属性伤害</color><color=#2BAD00>提升35%</color>。\n· 代理人触发暴击后，锐暴伤害<color=#2BAD00>提升10%</color>，持续5秒，重复触发时刷新持续时间。"
+        "buff_69015401": {
+          "title": "TBD",
+          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害<color=#2BAD00>提升40%</color>。\n· 代理人攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#A6C5FD>风属性伤害抗性</color>和<color=#2BAD00>25%</color>的<color=#F0D12B>物理伤害抗性</color>，<color=#FFFFFF>[普通攻击]</color>造成的伤害<color=#2BAD00>提升40%</color>。"
         },
-        "buff_69015102": {
-          "title": "环缭",
-          "desc": "· <color=#FFFFFF>[异常]</color>特性代理人的攻击力<color=#2BAD00>提升15%</color>，<color=#98EFF0>冰属性伤害</color>和<color=#FE437E>以太伤害</color><color=#2BAD00>提升30%</color>。\n· <color=#FFFFFF>[异常]</color>特性代理人造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>，<color=#FFFFFF>[异放]</color>伤害<color=#2BAD00>提升20%</color>。"
+        "buff_69015402": {
+          "title": "TBD",
+          "desc": "· <color=#FFFFFF>[锋御]</color>特性的代理人发动<color=#FFFFFF>[招架支援]</color>命中敌人后，积累其<color=#2BAD00>5%</color>的失衡值，此效果5秒内最多触发一次；攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#FF5521>火属性伤害抗性</color>。\n· 代理人攻击命中敌人并触发暴击后，防御力<color=#2BAD00>提升15%</color>，持续5秒，重复触发时刷新持续时间。"
         },
-        "buff_69015103": {
-          "title": "炽灭",
-          "desc": "· 代理人的<color=#FF5521>火属性伤害</color><color=#2BAD00>提升20%</color>，<color=#FF5521>火属性异常积蓄效率</color><color=#2BAD00>提升10%</color>。\n· 代理人造成<color=#FFFFFF>属性异常</color>伤害并触发暴击后，全队造成的属性异常伤害<color=#2BAD00>提升20%</color>，持续15秒，重复触发时刷新持续时间。"
+        "buff_69015403": {
+          "title": "TBD",
+          "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
         }
       },
       "monsters": [
