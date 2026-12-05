@@ -24,21 +24,21 @@
       "selectable_buff": {
         "buff_69015501": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[支援]</color>特性的代理人攻击命中敌人后，使其防御力<color=#2BAD00>降低20%</color>，持续20秒，重复触发时刷新持续时间。\n· <color=#FFFFFF>[强攻]</color>特性的代理人发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>后，自身暴击伤害<color=#2BAD00>提升40%</color>，持续15秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[支援]</color>特性的代理人攻击命中敌人后，使其防御力<color=#2BAD00>降低20%</color>，持续20秒，重复触发时刷新持续时间。\n· <color=#FFFFFF>[强攻]</color>特性的代理人发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>后，自身攻击力<color=#2BAD00>提升15%</color>，暴击伤害<color=#2BAD00>提升40%</color>，持续30秒，重复触发时刷新持续时间。"
         },
         "buff_69015502": {
           "title": "TBD",
           "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的攻击力<color=#2BAD00>提升10%</color>，<color=#2EB6FF>电属性伤害</color>和<color=#FE437E>以太伤害</color><color=#2BAD00>提升25%</color>。\n· 对敌人造成<color=#FFFFFF>[紊乱]</color>或<color=#FFFFFF>[异放]</color>伤害时，使其防御力<color=#2BAD00>降低15%</color>，持续15秒，重复触发时刷新持续时间。"
         },
         "buff_69015503": {
-          "title": "TBD",
-          "desc": "· 代理人造成的失衡值<color=#2BAD00>提升10%</color>，<color=#FF5521>火属性伤害</color><color=#2BAD00>提升20%</color>。\n· 代理人使敌人进入失衡状态后，全队锐暴伤害<color=#2BAD00>提升15%</color>，敌人失衡恢复速度<color=#2BAD00>降低10%</color>，持续20秒，重复触发时刷新持续时间。"
+          "title": "",
+          "desc": "· 真理号受到的属性异常伤害<color=#FFAF2C>降低-30%</color>。\n· 代理人成功触发真理号互相伤害后，使其受到的<color=#FFAF2C>暴击伤害提升60%</color>，全队代理人<color=#FFAF2C>攻击力提升25%</color>，持续<color=#FFAF2C>60</color>秒，重复触发时刷新持续时间。"
         }
       },
       "monsters": [
         {
           "name": "魇缚者·叶释渊",
-          "hp": 28745142,
+          "hp": 27718529,
           "defense": 953,
           "stun": 17586,
           "number": 1,
@@ -83,21 +83,21 @@
       "selectable_buff": {
         "buff_69015501": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[支援]</color>特性的代理人攻击命中敌人后，使其防御力<color=#2BAD00>降低20%</color>，持续20秒，重复触发时刷新持续时间。\n· <color=#FFFFFF>[强攻]</color>特性的代理人发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>后，自身暴击伤害<color=#2BAD00>提升40%</color>，持续15秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[支援]</color>特性的代理人攻击命中敌人后，使其防御力<color=#2BAD00>降低20%</color>，持续20秒，重复触发时刷新持续时间。\n· <color=#FFFFFF>[强攻]</color>特性的代理人发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>后，自身攻击力<color=#2BAD00>提升15%</color>，暴击伤害<color=#2BAD00>提升40%</color>，持续30秒，重复触发时刷新持续时间。"
         },
         "buff_69015502": {
           "title": "TBD",
           "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的攻击力<color=#2BAD00>提升10%</color>，<color=#2EB6FF>电属性伤害</color>和<color=#FE437E>以太伤害</color><color=#2BAD00>提升25%</color>。\n· 对敌人造成<color=#FFFFFF>[紊乱]</color>或<color=#FFFFFF>[异放]</color>伤害时，使其防御力<color=#2BAD00>降低15%</color>，持续15秒，重复触发时刷新持续时间。"
         },
         "buff_69015503": {
-          "title": "TBD",
-          "desc": "· 代理人造成的失衡值<color=#2BAD00>提升10%</color>，<color=#FF5521>火属性伤害</color><color=#2BAD00>提升20%</color>。\n· 代理人使敌人进入失衡状态后，全队锐暴伤害<color=#2BAD00>提升15%</color>，敌人失衡恢复速度<color=#2BAD00>降低10%</color>，持续20秒，重复触发时刷新持续时间。"
+          "title": "",
+          "desc": "· 真理号受到的属性异常伤害<color=#FFAF2C>降低-30%</color>。\n· 代理人成功触发真理号互相伤害后，使其受到的<color=#FFAF2C>暴击伤害提升60%</color>，全队代理人<color=#FFAF2C>攻击力提升25%</color>，持续<color=#FFAF2C>60</color>秒，重复触发时刷新持续时间。"
         }
       },
       "monsters": [
         {
           "name": "基塔布鲁·滞变畸兽",
-          "hp": 31588136,
+          "hp": 29331841,
           "defense": 953,
           "stun": 23277,
           "number": 1,
@@ -136,21 +136,21 @@
       "selectable_buff": {
         "buff_69015501": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[支援]</color>特性的代理人攻击命中敌人后，使其防御力<color=#2BAD00>降低20%</color>，持续20秒，重复触发时刷新持续时间。\n· <color=#FFFFFF>[强攻]</color>特性的代理人发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>后，自身暴击伤害<color=#2BAD00>提升40%</color>，持续15秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[支援]</color>特性的代理人攻击命中敌人后，使其防御力<color=#2BAD00>降低20%</color>，持续20秒，重复触发时刷新持续时间。\n· <color=#FFFFFF>[强攻]</color>特性的代理人发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>后，自身攻击力<color=#2BAD00>提升15%</color>，暴击伤害<color=#2BAD00>提升40%</color>，持续30秒，重复触发时刷新持续时间。"
         },
         "buff_69015502": {
           "title": "TBD",
           "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的攻击力<color=#2BAD00>提升10%</color>，<color=#2EB6FF>电属性伤害</color>和<color=#FE437E>以太伤害</color><color=#2BAD00>提升25%</color>。\n· 对敌人造成<color=#FFFFFF>[紊乱]</color>或<color=#FFFFFF>[异放]</color>伤害时，使其防御力<color=#2BAD00>降低15%</color>，持续15秒，重复触发时刷新持续时间。"
         },
         "buff_69015503": {
-          "title": "TBD",
-          "desc": "· 代理人造成的失衡值<color=#2BAD00>提升10%</color>，<color=#FF5521>火属性伤害</color><color=#2BAD00>提升20%</color>。\n· 代理人使敌人进入失衡状态后，全队锐暴伤害<color=#2BAD00>提升15%</color>，敌人失衡恢复速度<color=#2BAD00>降低10%</color>，持续20秒，重复触发时刷新持续时间。"
+          "title": "",
+          "desc": "· 真理号受到的属性异常伤害<color=#FFAF2C>降低-30%</color>。\n· 代理人成功触发真理号互相伤害后，使其受到的<color=#FFAF2C>暴击伤害提升60%</color>，全队代理人<color=#FFAF2C>攻击力提升25%</color>，持续<color=#FFAF2C>60</color>秒，重复触发时刷新持续时间。"
         }
       },
       "monsters": [
         {
           "name": "库萨里库",
-          "hp": 34987432,
+          "hp": 32929347,
           "defense": 953,
           "stun": 18934,
           "number": 1,
@@ -184,23 +184,23 @@
           "title": "",
           "desc": "·每次成功应对首领的攻击并使其触发特殊跪地，可获得<color=#FFAF2C>1000操作得分</color>；<Term:2000003></Term>期间，每次成功应对首领的攻击，可获得<color=#FFAF2C>500操作得分</color>；<color=#FFAF2C>[完美反制]</color>首领的<color=#FFAF2C>[控制技]</color>时，可获得<color=#FFAF2C>2000操作得分</color>。<Term:2000003></Term>期间，通过<color=#FFAF2C><Term:2000006></Term></color>造成<color=#FFAF2C>[完美反制]</color>时，会获得该次<color=#FFAF2C>[控制技]</color>剩余的成功应对得分。最多获得5000操作得分。"
         },
-        "buff_69014904": {
-          "title": "(Test1)TBD",
-          "desc": "· [完美反制]首领的控制技后，全队代理人造成的<color=#FFAF2C>失衡值</color>提升15%，<color=#FFAF2C>防御力</color>提升30%，攻击命中敌人时<color=#FFAF2C>暴击伤害</color>提升75%，<color=#FFFFFF>属性异常伤害</color>提升15%。\n· 首领失衡期间，全队代理人造成的<color=#FFAF2C>锐化伤害</color>提升60%，造成的<color=#A6C5FD>风属性</color>和<color=#98EFF0>冰属性</color>暴击伤害提升80%，且无视首领40%的防御力。"
+        "buff_69015604": {
+          "title": "TBD",
+          "desc": "· <color=#FFAF2C>[完美反制]首领敌人的[控制技]</color>后，敌人的失衡易伤倍率<color=#2BAD00>提升25%</color>，全队代理人造成的失衡值<color=#2BAD00>提升15%</color>，攻击力<color=#2BAD00>提升20%</color>。\n· 首领敌人处于失衡状态期间，全队代理人造成的锐化伤害<color=#2BAD00>提升50%</color>，造成的<color=#A6C5FD>风属性伤害</color>和<color=#F0D12B>物理伤害</color>的暴击伤害<color=#2BAD00>提升60%</color>，且相关攻击无视其<color=#2BAD00>30%</color>的防御力。"
         }
       },
       "selectable_buff": {
         "buff_69015501": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[支援]</color>特性的代理人攻击命中敌人后，使其防御力<color=#2BAD00>降低20%</color>，持续20秒，重复触发时刷新持续时间。\n· <color=#FFFFFF>[强攻]</color>特性的代理人发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>后，自身暴击伤害<color=#2BAD00>提升40%</color>，持续15秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[支援]</color>特性的代理人攻击命中敌人后，使其防御力<color=#2BAD00>降低20%</color>，持续20秒，重复触发时刷新持续时间。\n· <color=#FFFFFF>[强攻]</color>特性的代理人发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>后，自身攻击力<color=#2BAD00>提升15%</color>，暴击伤害<color=#2BAD00>提升40%</color>，持续30秒，重复触发时刷新持续时间。"
         },
         "buff_69015502": {
           "title": "TBD",
           "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的攻击力<color=#2BAD00>提升10%</color>，<color=#2EB6FF>电属性伤害</color>和<color=#FE437E>以太伤害</color><color=#2BAD00>提升25%</color>。\n· 对敌人造成<color=#FFFFFF>[紊乱]</color>或<color=#FFFFFF>[异放]</color>伤害时，使其防御力<color=#2BAD00>降低15%</color>，持续15秒，重复触发时刷新持续时间。"
         },
         "buff_69015503": {
-          "title": "TBD",
-          "desc": "· 代理人造成的失衡值<color=#2BAD00>提升10%</color>，<color=#FF5521>火属性伤害</color><color=#2BAD00>提升20%</color>。\n· 代理人使敌人进入失衡状态后，全队锐暴伤害<color=#2BAD00>提升15%</color>，敌人失衡恢复速度<color=#2BAD00>降低10%</color>，持续20秒，重复触发时刷新持续时间。"
+          "title": "",
+          "desc": "· 真理号受到的属性异常伤害<color=#FFAF2C>降低-30%</color>。\n· 代理人成功触发真理号互相伤害后，使其受到的<color=#FFAF2C>暴击伤害提升60%</color>，全队代理人<color=#FFAF2C>攻击力提升25%</color>，持续<color=#FFAF2C>60</color>秒，重复触发时刷新持续时间。"
         }
       },
       "monsters": [

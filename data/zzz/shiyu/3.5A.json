@@ -376,9 +376,9 @@
             [
               {
                 "name": "拉赫穆",
-                "hp": 5490267,
+                "hp": 5686930,
                 "defense": 715,
-                "stun": 10822,
+                "stun": 12274,
                 "number": 1,
                 "hp_ratio_sum": 1,
                 "weakness": [
@@ -703,32 +703,32 @@
           "monsters": [
             [
               {
-                "name": "秽蚀·狂乱暴徒",
-                "hp": 7126827,
+                "name": "离子体·普格努斯",
+                "hp": 9065226,
                 "defense": 858,
-                "stun": 10286,
+                "stun": 15080,
                 "number": 1,
                 "hp_ratio_sum": 1,
                 "weakness": [
-                  "以太"
-                ],
-                "resistance": [
+                  "冰",
                   "物理"
                 ],
+                "resistance": [],
                 "type": "B"
               },
               {
-                "name": "秽蚀·特里诺斯",
-                "hp": 10294141,
-                "defense": 858,
-                "stun": 11830,
+                "name": "秽蚀·盛怒恶霸",
+                "hp": 11315967,
+                "defense": 794,
+                "stun": 12601,
                 "number": 1,
                 "hp_ratio_sum": 1,
                 "weakness": [
-                  "以太"
+                  "火",
+                  "物理"
                 ],
                 "resistance": [
-                  "物理"
+                  "电"
                 ],
                 "type": "B"
               }
@@ -736,7 +736,7 @@
             [
               {
                 "name": "「空域戒戍者」",
-                "hp": 80140614,
+                "hp": 66432351,
                 "defense": 953,
                 "stun": 21120,
                 "number": 1,
@@ -834,7 +834,7 @@
             [
               {
                 "name": "「卫士Ⅱ型」",
-                "hp": 6498274,
+                "hp": 6931492,
                 "defense": 858,
                 "stun": 11170,
                 "number": 1,
@@ -849,7 +849,7 @@
               },
               {
                 "name": "突击炮手",
-                "hp": 5090166,
+                "hp": 5429510,
                 "defense": 858,
                 "stun": 7121,
                 "number": 1,
@@ -866,7 +866,7 @@
             [
               {
                 "name": "骇鸟",
-                "hp": 40518799,
+                "hp": 43717652,
                 "defense": 953,
                 "stun": 14328,
                 "number": 1,
@@ -911,32 +911,32 @@
           "monsters": [
             [
               {
-                "name": "秽蚀·狂乱暴徒",
-                "hp": 7126827,
+                "name": "离子体·普格努斯",
+                "hp": 9065226,
                 "defense": 858,
-                "stun": 10286,
+                "stun": 15080,
                 "number": 1,
                 "hp_ratio_sum": 1,
                 "weakness": [
-                  "以太"
-                ],
-                "resistance": [
+                  "冰",
                   "物理"
                 ],
+                "resistance": [],
                 "type": "B"
               },
               {
-                "name": "秽蚀·特里诺斯",
-                "hp": 10294141,
-                "defense": 858,
-                "stun": 11830,
+                "name": "秽蚀·盛怒恶霸",
+                "hp": 11315967,
+                "defense": 794,
+                "stun": 12601,
                 "number": 1,
                 "hp_ratio_sum": 1,
                 "weakness": [
-                  "以太"
+                  "火",
+                  "物理"
                 ],
                 "resistance": [
-                  "物理"
+                  "电"
                 ],
                 "type": "B"
               }
@@ -944,7 +944,7 @@
             [
               {
                 "name": "「空域戒戍者」",
-                "hp": 80140614,
+                "hp": 66432351,
                 "defense": 953,
                 "stun": 21120,
                 "number": 1,
@@ -1068,7 +1068,7 @@
             [
               {
                 "name": "「卫士Ⅱ型」",
-                "hp": 6498274,
+                "hp": 6931492,
                 "defense": 858,
                 "stun": 11170,
                 "number": 1,
@@ -1083,7 +1083,7 @@
               },
               {
                 "name": "突击炮手",
-                "hp": 5090166,
+                "hp": 5429510,
                 "defense": 858,
                 "stun": 7121,
                 "number": 1,
@@ -1100,7 +1100,7 @@
             [
               {
                 "name": "骇鸟",
-                "hp": 40518799,
+                "hp": 43717652,
                 "defense": 953,
                 "stun": 14328,
                 "number": 1,

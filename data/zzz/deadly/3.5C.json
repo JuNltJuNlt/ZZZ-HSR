@@ -32,7 +32,7 @@
         },
         "buff_69015603": {
           "title": "TBD",
-          "desc": "· 队伍内存在2/3名<color=#FFFFFF>[异常]</color>特性的代理人时，全队造成的属性异常伤害分别<color=#2BAD00>提升10%/30%</color>，攻击力分别<color=#2BAD00>提升5%/15%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队每名角色获得<color=#2BAD00>500点喧响值</color>，此效果20秒内最多触发一次。"
+          "desc": "· 队伍内存在2/3名<color=#FFFFFF>[异常]</color>特性的代理人时，全队造成的属性异常伤害<color=#2BAD00>提升10%/30%</color>，攻击力<color=#2BAD00>提升5%/15%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队每名角色获得<color=#2BAD00>500点喧响值</color>，此效果20秒内最多触发一次。"
         }
       },
       "monsters": [
@@ -62,7 +62,7 @@
       "isFinal": false
     },
     "zone_69056102": {
-      "name": "新生之结·？？？",
+      "name": "新生之结·无名容盏",
       "stage_num": 2,
       "monster_level": 70,
       "layer_buff": {
@@ -70,13 +70,13 @@
           "title": "",
           "desc": "· 适合<IconMap:Icon_AvatarClass_Armorer><color=#FFAF2C>[锋御]</color>特性的代理人挑战。"
         },
-        "buff_69015107": {
-          "title": "",
-          "desc": "· 发动招架支援破除首领的强化部位或者击破其分裂体可以获得1层[裂核]，每层使首领的<color=#2BAD00>失衡易伤倍率提升10%</color>，并使全队代理人获得<color=#2BAD00>锐化伤害提升15%</color>，[裂核]最多叠加2层。\n· 首领受到的<color=#2BAD00>异常伤害降低40%</color>。"
-        },
         "buff_69015108": {
           "title": "",
           "desc": "· 成功<color=#FFAF2C>击破分裂体</color>时，可获得<color=#FFAF2C>2000操作得分</color>。\n· <color=#FFAF2C>[完美反制]</color>首领的<color=#FFAF2C>[控制技]</color>时，可获得<color=#FFAF2C>2000操作得分</color>。\n· 成功<color=#FFAF2C>破坏[始主祭剑]</color>时，可获得<color=#FFAF2C>1500操作得分</color>，最多获得5000操作得分。"
+        },
+        "buff_69015407": {
+          "title": "",
+          "desc": "· [完美反制]首领的[控制技]时，使首领的<color=#2BAD00>失衡易伤倍率提升35%</color>，并使全队代理人<color=#2BAD00>锐暴伤害提升20%</color>，首领失衡期间，全队代理人<color=#2BAD00>锐暴伤害提升10%</color>。\n· 首领受到的<color=#2BAD00>异常伤害降低40%</color>。"
         }
       },
       "selectable_buff": {
@@ -90,7 +90,7 @@
         },
         "buff_69015603": {
           "title": "TBD",
-          "desc": "· 队伍内存在2/3名<color=#FFFFFF>[异常]</color>特性的代理人时，全队造成的属性异常伤害分别<color=#2BAD00>提升10%/30%</color>，攻击力分别<color=#2BAD00>提升5%/15%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队每名角色获得<color=#2BAD00>500点喧响值</color>，此效果20秒内最多触发一次。"
+          "desc": "· 队伍内存在2/3名<color=#FFFFFF>[异常]</color>特性的代理人时，全队造成的属性异常伤害<color=#2BAD00>提升10%/30%</color>，攻击力<color=#2BAD00>提升5%/15%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队每名角色获得<color=#2BAD00>500点喧响值</color>，此效果20秒内最多触发一次。"
         }
       },
       "monsters": [
@@ -147,7 +147,7 @@
         },
         "buff_69015603": {
           "title": "TBD",
-          "desc": "· 队伍内存在2/3名<color=#FFFFFF>[异常]</color>特性的代理人时，全队造成的属性异常伤害分别<color=#2BAD00>提升10%/30%</color>，攻击力分别<color=#2BAD00>提升5%/15%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队每名角色获得<color=#2BAD00>500点喧响值</color>，此效果20秒内最多触发一次。"
+          "desc": "· 队伍内存在2/3名<color=#FFFFFF>[异常]</color>特性的代理人时，全队造成的属性异常伤害<color=#2BAD00>提升10%/30%</color>，攻击力<color=#2BAD00>提升5%/15%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队每名角色获得<color=#2BAD00>500点喧响值</color>，此效果20秒内最多触发一次。"
         }
       },
       "monsters": [
@@ -179,21 +179,17 @@
   },
   "final_zone": {
     "zone_69056201": {
-      "name": "异构·库萨里库",
+      "name": "异构·以太异体·特里薇亚",
       "stage_num": 1,
       "monster_level": 70,
       "layer_buff": {
-        "buff_69013005": {
+        "buff_69015405": {
           "title": "",
-          "desc": "· 适合<IconMap:Icon_AvatarClass_Armorer><color=#FFAF2C>[锋御]</color>特性的代理人挑战。"
+          "desc": "· 首领处于泄露奇点空间内时，获得[虚化]，抗打断等级提升，代理人对首领造成的暴击伤害提升<color=#FFAF2C>60%</color>。首领进入失衡状态时，将退出泄露奇点空间，并移除[虚化]。\n· 代理人成功对首领触发<Term:2000004></Term>时，或首领进入失衡状态时，首领获得1层[锐防]，最多叠加2层。\n· [锐防]仅在首领失衡期间生效。每层[锐防]使首领的失衡易伤倍率提升<color=#FFAF2C>15%</color>，防御力降低<color=#FFAF2C>15%</color>，并使代理人对首领造成的锐化伤害提升<color=#FFAF2C>20%</color>。首领失衡结束时，移除全部[锐防]，并重新进入泄露奇点。"
         },
-        "buff_69014507": {
+        "buff_69015406": {
           "title": "",
-          "desc": "· 在库萨里库开启[侵蚀壁垒]后，使用<color=#FFFFFF>[招架支援]</color>反制库萨里库的<Term:2000005></Term>并对其造成部位破坏，可获得<color=#FFAF2C>1000操作得分</color>；成功通过<color=#FFFFFF>[招架支援]</color>应对<Term:2000005></Term>时，可获得<color=#FFAF2C>700操作得分</color>；<color=#FFAF2C>[完美反制]</color>库萨里库的<Term:2000003></Term>时，可获得<color=#FFAF2C>2000操作得分</color>。最多获得5000操作得分。"
-        },
-        "buff_69015105": {
-          "title": "",
-          "desc": "· 代理人成功使用[招架支援]应对库萨里库的<Term:2000005></Term>时，将对其施加1层[识破]，使库萨里库进入失衡状态时，对其施加2层[识破]。每层[识破]会使其受到的<color=#FFAF2C>锐暴伤害提升5%</color>，并使全队<color=#FFAF2C>锐化伤害提高15%</color>，[识破]最多叠加4层，持续<color=#FFAF2C>30</color>秒，重复触发时刷新持续时间。"
+          "desc": "· 每次成功触发<Term:2000004></Term>应对敌人攻击，可额外获得<color=#FFAF2C>1000操作得分</color>；\n· 敌人展开空间屏障后，每次成功踩踏金色的曜界并触发招架支援，可额外获得<color=#FFAF2C>1500操作得分</color>；最多获得5000操作得分。"
         }
       },
       "selectable_buff": {
@@ -207,23 +203,27 @@
         },
         "buff_69015603": {
           "title": "TBD",
-          "desc": "· 队伍内存在2/3名<color=#FFFFFF>[异常]</color>特性的代理人时，全队造成的属性异常伤害分别<color=#2BAD00>提升10%/30%</color>，攻击力分别<color=#2BAD00>提升5%/15%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队每名角色获得<color=#2BAD00>500点喧响值</color>，此效果20秒内最多触发一次。"
+          "desc": "· 队伍内存在2/3名<color=#FFFFFF>[异常]</color>特性的代理人时，全队造成的属性异常伤害<color=#2BAD00>提升10%/30%</color>，攻击力<color=#2BAD00>提升5%/15%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队每名角色获得<color=#2BAD00>500点喧响值</color>，此效果20秒内最多触发一次。"
         }
       },
       "monsters": [
         {
-          "name": "异构·库萨里库",
-          "hp": 38858030,
+          "name": "异构·以太异体·特里薇亚",
+          "hp": 36997314,
           "defense": 953,
-          "stun": 19007,
+          "stun": 20431,
           "number": 1,
           "hp_ratio_sum": 1,
-          "weakness": ["火"],
-          "resistance": [],
+          "weakness": [
+            "风"
+          ],
+          "resistance": [
+            ""
+          ],
           "type": "S"
         }
       ],
-      "weakness": [],
+      "weakness": ["风"],
       "goal": {
         "s": 30000,
         "a": 20000,

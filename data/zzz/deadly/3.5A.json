@@ -4,44 +4,62 @@
   "time": "2026-11-25 04:00:00 - 2027-02-03 03:59:59",
   "normal_zone": {
     "zone_69054101": {
-      "name": "恶名·死路屠夫",
+      "name": "OfficialName_Monster_VeritasPress",
       "stage_num": 1,
       "monster_level": 70,
       "layer_buff": {
-        "buff_69010402": {
+        "buff_69013001": {
           "title": "",
-          "desc": "· 属性异常对首领敌人造成的伤害提升50%；恶名·死路屠夫处于<color=#FFFFFF>[以太强化]</color>状态时，承受的伤害降低15%，代理人对其造成的失衡值降低30%；代理人对恶名·死路屠夫触发<color=#FFFFFF>[紊乱]</color>后，使其立即退出<color=#FFFFFF>[以太强化]</color>状态。"
+          "desc": "· 适合<IconMap:Icon_AvatarClass_Attack><color=#FFAF2C>[强攻]</color>特性的代理人挑战。"
         },
-        "buff_69013702": {
+        "buff_69015503": {
           "title": "",
-          "desc": "· 成功<color=#FFAF2C>施加[紊乱]</color>时，可获得<color=#FFAF2C>300操作得分</color>，最多获得5000操作得分。"
+          "desc": "· 真理号受到的属性异常伤害<color=#FFAF2C>降低-30%</color>。\n· 代理人成功触发真理号互相伤害后，使其受到的<color=#FFAF2C>暴击伤害提升60%</color>，全队代理人<color=#FFAF2C>攻击力提升25%</color>，持续<color=#FFAF2C>60</color>秒，重复触发时刷新持续时间。"
+        },
+        "buff_69015504": {
+          "title": "",
+          "desc": "· 成功触发真理号互相伤害时，可获得<color=#FFAF2C>1500操作得分</color>；每成功应对一次真理号的连携招架时，可获得<color=#FFAF2C>500操作得分</color>；成功通过<color=#FFFFFF>[招架支援]</color>对其造成部位破坏时，可获得<color=#FFAF2C>500操作得分</color>。最多获得5000操作得分。"
         }
       },
       "selectable_buff": {
         "buff_69015401": {
           "title": "TBD",
-          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害<color=#2BAD00>提升40%</color>。\n· 代理人攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#A6C5FD>风属性伤害抗性</color>，<color=#FFFFFF>[普通攻击]</color>造成的伤害<color=#2BAD00>提升40%</color>。"
+          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害<color=#2BAD00>提升40%</color>。\n· 代理人攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#A6C5FD>风属性伤害抗性</color>和<color=#2BAD00>25%</color>的<color=#F0D12B>物理伤害抗性</color>，<color=#FFFFFF>[普通攻击]</color>造成的伤害<color=#2BAD00>提升40%</color>。"
         },
         "buff_69015402": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[锋御]</color>特性的代理人发动<color=#FFFFFF>[招架支援]</color>命中敌人后，积累其<color=#2BAD00>5%</color>的失衡值；攻击命中敌人时，无视其<color=#2BAD00>15%</color>的<color=#FF5521>火属性伤害抗性</color>。\n· 代理人攻击命中敌人并触发暴击后，防御力<color=#2BAD00>提升10%</color>，持续5秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[锋御]</color>特性的代理人发动<color=#FFFFFF>[招架支援]</color>命中敌人后，积累其<color=#2BAD00>5%</color>的失衡值，此效果5秒内最多触发一次；攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#FF5521>火属性伤害抗性</color>。\n· 代理人攻击命中敌人并触发暴击后，防御力<color=#2BAD00>提升15%</color>，持续5秒，重复触发时刷新持续时间。"
         },
         "buff_69015403": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升25%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升15%</color>，持续15秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
         }
       },
       "monsters": [
         {
-          "name": "恶名·死路屠夫",
-          "hp": 15369429,
+          "name": "「真理号」",
+          "hp": 32274908,
           "defense": 953,
-          "stun": 15487,
+          "stun": 19007,
           "number": 1,
           "hp_ratio_sum": 1,
           "weakness": [
-            "冰",
-            "以太"
+            "电",
+            "风"
+          ],
+          "resistance": [],
+          "type": "S"
+        },
+        {
+          "name": "",
+          "hp": 32274908,
+          "defense": 953,
+          "stun": 19007,
+          "number": 1,
+          "hp_ratio_sum": 1,
+          "weakness": [
+            "电",
+            "风"
           ],
           "resistance": [],
           "type": "S"
@@ -56,7 +74,7 @@
       "isFinal": false
     },
     "zone_69054102": {
-      "name": "新生之结·？？？",
+      "name": "新生之结·无名容盏",
       "stage_num": 2,
       "monster_level": 70,
       "layer_buff": {
@@ -74,23 +92,23 @@
         }
       },
       "selectable_buff": {
-        "buff_69015401": {
-          "title": "TBD",
-          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害<color=#2BAD00>提升40%</color>。\n· 代理人攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#A6C5FD>风属性伤害抗性</color>，<color=#FFFFFF>[普通攻击]</color>造成的伤害<color=#2BAD00>提升40%</color>。"
+        "buff_69015101": {
+          "title": "淬火",
+          "desc": "· <color=#FFFFFF>[锋御]</color>特性代理人的防御力<color=#2BAD00>提升7.5%</color>，<color=#FF5521>火属性伤害</color><color=#2BAD00>提升35%</color>。\n· 代理人触发暴击后，锐暴伤害<color=#2BAD00>提升10%</color>，持续5秒，重复触发时刷新持续时间。"
         },
-        "buff_69015402": {
-          "title": "TBD",
-          "desc": "· <color=#FFFFFF>[锋御]</color>特性的代理人发动<color=#FFFFFF>[招架支援]</color>命中敌人后，积累其<color=#2BAD00>5%</color>的失衡值；攻击命中敌人时，无视其<color=#2BAD00>15%</color>的<color=#FF5521>火属性伤害抗性</color>。\n· 代理人攻击命中敌人并触发暴击后，防御力<color=#2BAD00>提升10%</color>，持续5秒，重复触发时刷新持续时间。"
+        "buff_69015102": {
+          "title": "环缭",
+          "desc": "· <color=#FFFFFF>[异常]</color>特性代理人的攻击力<color=#2BAD00>提升15%</color>，<color=#98EFF0>冰属性伤害</color>和<color=#FE437E>以太伤害</color><color=#2BAD00>提升30%</color>。\n· <color=#FFFFFF>[异常]</color>特性代理人造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>，<color=#FFFFFF>[异放]</color>伤害<color=#2BAD00>提升20%</color>。"
         },
-        "buff_69015403": {
-          "title": "TBD",
-          "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升25%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升15%</color>，持续15秒，重复触发时刷新持续时间。"
+        "buff_69015103": {
+          "title": "炽灭",
+          "desc": "· 代理人的<color=#FF5521>火属性伤害</color><color=#2BAD00>提升20%</color>，<color=#FF5521>火属性异常积蓄效率</color><color=#2BAD00>提升10%</color>。\n· 代理人造成<color=#FFFFFF>属性异常</color>伤害并触发暴击后，全队造成的属性异常伤害<color=#2BAD00>提升20%</color>，持续15秒，重复触发时刷新持续时间。"
         }
       },
       "monsters": [
         {
           "name": "新生之结·无名容盏",
-          "hp": 43058898,
+          "hp": 40958464,
           "defense": 953,
           "stun": 19007,
           "number": 1,
@@ -133,21 +151,21 @@
       "selectable_buff": {
         "buff_69015401": {
           "title": "TBD",
-          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害<color=#2BAD00>提升40%</color>。\n· 代理人攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#A6C5FD>风属性伤害抗性</color>，<color=#FFFFFF>[普通攻击]</color>造成的伤害<color=#2BAD00>提升40%</color>。"
+          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害<color=#2BAD00>提升40%</color>。\n· 代理人攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#A6C5FD>风属性伤害抗性</color>和<color=#2BAD00>25%</color>的<color=#F0D12B>物理伤害抗性</color>，<color=#FFFFFF>[普通攻击]</color>造成的伤害<color=#2BAD00>提升40%</color>。"
         },
         "buff_69015402": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[锋御]</color>特性的代理人发动<color=#FFFFFF>[招架支援]</color>命中敌人后，积累其<color=#2BAD00>5%</color>的失衡值；攻击命中敌人时，无视其<color=#2BAD00>15%</color>的<color=#FF5521>火属性伤害抗性</color>。\n· 代理人攻击命中敌人并触发暴击后，防御力<color=#2BAD00>提升10%</color>，持续5秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[锋御]</color>特性的代理人发动<color=#FFFFFF>[招架支援]</color>命中敌人后，积累其<color=#2BAD00>5%</color>的失衡值，此效果5秒内最多触发一次；攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#FF5521>火属性伤害抗性</color>。\n· 代理人攻击命中敌人并触发暴击后，防御力<color=#2BAD00>提升15%</color>，持续5秒，重复触发时刷新持续时间。"
         },
         "buff_69015403": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升25%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升15%</color>，持续15秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
         }
       },
       "monsters": [
         {
           "name": "基塔布鲁·滞变畸兽",
-          "hp": 31588136,
+          "hp": 29331841,
           "defense": 953,
           "stun": 23277,
           "number": 1,
@@ -168,51 +186,51 @@
   },
   "final_zone": {
     "zone_69054201": {
-      "name": "异构·库萨里库",
+      "name": "异构·以太异体·特里薇亚",
       "stage_num": 1,
       "monster_level": 70,
       "layer_buff": {
-        "buff_69013005": {
+        "buff_69015405": {
           "title": "",
-          "desc": "· 适合<IconMap:Icon_AvatarClass_Armorer><color=#FFAF2C>[锋御]</color>特性的代理人挑战。"
+          "desc": "· 首领处于泄露奇点空间内时，获得[虚化]，抗打断等级提升，代理人对首领造成的暴击伤害提升<color=#FFAF2C>60%</color>。首领进入失衡状态时，将退出泄露奇点空间，并移除[虚化]。\n· 代理人成功对首领触发<Term:2000004></Term>时，或首领进入失衡状态时，首领获得1层[锐防]，最多叠加2层。\n· [锐防]仅在首领失衡期间生效。每层[锐防]使首领的失衡易伤倍率提升<color=#FFAF2C>15%</color>，防御力降低<color=#FFAF2C>15%</color>，并使代理人对首领造成的锐化伤害提升<color=#FFAF2C>20%</color>。首领失衡结束时，移除全部[锐防]，并重新进入泄露奇点。"
         },
-        "buff_69014507": {
+        "buff_69015406": {
           "title": "",
-          "desc": "· 在库萨里库开启[侵蚀壁垒]后，使用<color=#FFFFFF>[招架支援]</color>反制库萨里库的<Term:2000005></Term>并对其造成部位破坏，可获得<color=#FFAF2C>1000操作得分</color>；成功通过<color=#FFFFFF>[招架支援]</color>应对<Term:2000005></Term>时，可获得<color=#FFAF2C>700操作得分</color>；<color=#FFAF2C>[完美反制]</color>库萨里库的<Term:2000003></Term>时，可获得<color=#FFAF2C>2000操作得分</color>。最多获得5000操作得分。"
-        },
-        "buff_69015105": {
-          "title": "",
-          "desc": "· 代理人成功使用[招架支援]应对库萨里库的<Term:2000005></Term>时，将对其施加1层[识破]，使库萨里库进入失衡状态时，对其施加2层[识破]。每层[识破]会使其受到的<color=#FFAF2C>锐暴伤害提升5%</color>，并使全队<color=#FFAF2C>锐化伤害提高15%</color>，[识破]最多叠加4层，持续<color=#FFAF2C>30</color>秒，重复触发时刷新持续时间。"
+          "desc": "· 每次成功触发<Term:2000004></Term>应对敌人攻击，可额外获得<color=#FFAF2C>1000操作得分</color>；\n· 敌人展开空间屏障后，每次成功踩踏金色的曜界并触发招架支援，可额外获得<color=#FFAF2C>1500操作得分</color>；最多获得5000操作得分。"
         }
       },
       "selectable_buff": {
         "buff_69015401": {
           "title": "TBD",
-          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害<color=#2BAD00>提升40%</color>。\n· 代理人攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#A6C5FD>风属性伤害抗性</color>，<color=#FFFFFF>[普通攻击]</color>造成的伤害<color=#2BAD00>提升40%</color>。"
+          "desc": "· 队伍内存在<color=#FFFFFF>[支援]</color>特性的代理人时，全队暴击伤害<color=#2BAD00>提升40%</color>。\n· 代理人攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#A6C5FD>风属性伤害抗性</color>和<color=#2BAD00>25%</color>的<color=#F0D12B>物理伤害抗性</color>，<color=#FFFFFF>[普通攻击]</color>造成的伤害<color=#2BAD00>提升40%</color>。"
         },
         "buff_69015402": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[锋御]</color>特性的代理人发动<color=#FFFFFF>[招架支援]</color>命中敌人后，积累其<color=#2BAD00>5%</color>的失衡值；攻击命中敌人时，无视其<color=#2BAD00>15%</color>的<color=#FF5521>火属性伤害抗性</color>。\n· 代理人攻击命中敌人并触发暴击后，防御力<color=#2BAD00>提升10%</color>，持续5秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[锋御]</color>特性的代理人发动<color=#FFFFFF>[招架支援]</color>命中敌人后，积累其<color=#2BAD00>5%</color>的失衡值，此效果5秒内最多触发一次；攻击命中敌人时，无视其<color=#2BAD00>25%</color>的<color=#FF5521>火属性伤害抗性</color>。\n· 代理人攻击命中敌人并触发暴击后，防御力<color=#2BAD00>提升15%</color>，持续5秒，重复触发时刷新持续时间。"
         },
         "buff_69015403": {
           "title": "TBD",
-          "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升25%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升15%</color>，持续15秒，重复触发时刷新持续时间。"
+          "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
         }
       },
       "monsters": [
         {
-          "name": "异构·库萨里库",
-          "hp": 38858030,
+          "name": "异构·以太异体·特里薇亚",
+          "hp": 36997314,
           "defense": 953,
-          "stun": 19007,
+          "stun": 20431,
           "number": 1,
           "hp_ratio_sum": 1,
-          "weakness": ["火"],
-          "resistance": [],
+          "weakness": [
+            "风"
+          ],
+          "resistance": [
+            ""
+          ],
           "type": "S"
         }
       ],
-      "weakness": [],
+      "weakness": ["风"],
       "goal": {
         "s": 30000,
         "a": 20000,
