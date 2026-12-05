@@ -207,12 +207,8 @@
           "stun": 20431,
           "number": 1,
           "hp_ratio_sum": 1,
-          "weakness": [
-            ""
-          ],
-          "resistance": [
-            ""
-          ],
+          "weakness": ["风"],
+          "resistance": [],
           "type": "S"
         }
       ],
