@@ -634,7 +634,7 @@
         },
         "buff_62001673": {
           "title": "TBD",
-          "desc": "· 代理人的<color=#FF5521>火属性伤害</color>提升20%，异常精通提升30点。\n· 代理人造成<color=#FFFFFF>属性异常</color>伤害并触发暴击后，全队造成的属性异常伤害提升20%，持续15秒，重复触发时刷新持续时间。"
+          "desc": "· 代理人的<color=#FF5521>火属性伤害</color>提升30%，防御力和攻击力提升10%。\n· 代理人造成<color=#FFFFFF>属性异常</color>伤害并触发暴击后，全队造成的属性异常伤害提升20%，持续15秒，重复触发时刷新持续时间。"
         }
       },
       "layer_room": {
@@ -642,20 +642,6 @@
           "level": 70,
           "monsters": [
             [
-              {
-                "name": "阿佩卡",
-                "hp": 1021307,
-                "defense": 572,
-                "stun": 2115,
-                "number": 1,
-                "hp_ratio_sum": 1,
-                "weakness": [
-                  "冰",
-                  "以太"
-                ],
-                "resistance": [],
-                "type": "C"
-              },
               {
                 "name": "杜拉罕",
                 "hp": 5468042,
@@ -671,18 +657,18 @@
                 "type": "B"
               },
               {
-                "name": "颂礼赞者",
-                "hp": 1481006,
-                "defense": 636,
-                "stun": 2327,
+                "name": "铁道地精",
+                "hp": 5468042,
+                "defense": 715,
+                "stun": 9335,
                 "number": 1,
                 "hp_ratio_sum": 1,
                 "weakness": [
-                  "火",
-                  "物理"
+                  "冰",
+                  "以太"
                 ],
                 "resistance": [],
-                "type": "C"
+                "type": "B"
               }
             ],
             [
@@ -722,7 +708,7 @@
             [
               {
                 "name": "城防戍卫布",
-                "hp": 10389353,
+                "hp": 9350418,
                 "defense": 858,
                 "stun": 14002,
                 "number": 1,
@@ -736,7 +722,7 @@
               },
               {
                 "name": "特勤镇暴布",
-                "hp": 1940705,
+                "hp": 1746635,
                 "defense": 683,
                 "stun": 3173,
                 "number": 1,
@@ -750,7 +736,7 @@
               },
               {
                 "name": "空域侦巡布",
-                "hp": 1940705,
+                "hp": 1746635,
                 "defense": 683,
                 "stun": 3173,
                 "number": 1,
@@ -766,7 +752,7 @@
             [
               {
                 "name": "秽蚀·简",
-                "hp": 58750563,
+                "hp": 48701125,
                 "defense": 953,
                 "stun": 14328,
                 "number": 1,
@@ -799,17 +785,19 @@
           "monsters": [
             [
               {
-                "name": "怒蛇",
+                "name": "拉赫穆",
                 "hp": 10389353,
                 "defense": 715,
                 "stun": 14002,
                 "number": 1,
                 "hp_ratio_sum": 1,
                 "weakness": [
-                  "火",
-                  "风"
+                  "冰",
+                  "电"
                 ],
-                "resistance": [],
+                "resistance": [
+                  "物理"
+                ],
                 "type": "B"
               }
             ],
@@ -862,20 +850,6 @@
           "monsters": [
             [
               {
-                "name": "阿佩卡",
-                "hp": 1021307,
-                "defense": 572,
-                "stun": 2115,
-                "number": 1,
-                "hp_ratio_sum": 1,
-                "weakness": [
-                  "冰",
-                  "以太"
-                ],
-                "resistance": [],
-                "type": "C"
-              },
-              {
                 "name": "杜拉罕",
                 "hp": 5468042,
                 "defense": 922,
@@ -890,18 +864,18 @@
                 "type": "B"
               },
               {
-                "name": "颂礼赞者",
-                "hp": 1481006,
-                "defense": 636,
-                "stun": 2327,
+                "name": "铁道地精",
+                "hp": 5468042,
+                "defense": 715,
+                "stun": 9335,
                 "number": 1,
                 "hp_ratio_sum": 1,
                 "weakness": [
-                  "火",
-                  "物理"
+                  "冰",
+                  "以太"
                 ],
                 "resistance": [],
-                "type": "C"
+                "type": "B"
               }
             ],
             [
@@ -954,7 +928,7 @@
             [
               {
                 "name": "城防戍卫布",
-                "hp": 10389353,
+                "hp": 9350418,
                 "defense": 858,
                 "stun": 14002,
                 "number": 1,
@@ -968,7 +942,7 @@
               },
               {
                 "name": "特勤镇暴布",
-                "hp": 1940705,
+                "hp": 1746635,
                 "defense": 683,
                 "stun": 3173,
                 "number": 1,
@@ -982,7 +956,7 @@
               },
               {
                 "name": "空域侦巡布",
-                "hp": 1940705,
+                "hp": 1746635,
                 "defense": 683,
                 "stun": 3173,
                 "number": 1,
@@ -998,7 +972,7 @@
             [
               {
                 "name": "秽蚀·简",
-                "hp": 58750563,
+                "hp": 48701125,
                 "defense": 953,
                 "stun": 14328,
                 "number": 1,
@@ -1035,7 +1009,7 @@
       "layer_buff": {
         "buff_62001673": {
           "title": "TBD",
-          "desc": "· 代理人的<color=#FF5521>火属性伤害</color>提升20%，异常精通提升30点。\n· 代理人造成<color=#FFFFFF>属性异常</color>伤害并触发暴击后，全队造成的属性异常伤害提升20%，持续15秒，重复触发时刷新持续时间。"
+          "desc": "· 代理人的<color=#FF5521>火属性伤害</color>提升30%，防御力和攻击力提升10%。\n· 代理人造成<color=#FFFFFF>属性异常</color>伤害并触发暴击后，全队造成的属性异常伤害提升20%，持续15秒，重复触发时刷新持续时间。"
         }
       },
       "layer_room": {
@@ -1044,17 +1018,19 @@
           "monsters": [
             [
               {
-                "name": "怒蛇",
+                "name": "拉赫穆",
                 "hp": 10389353,
                 "defense": 715,
                 "stun": 14002,
                 "number": 1,
                 "hp_ratio_sum": 1,
                 "weakness": [
-                  "火",
-                  "风"
+                  "冰",
+                  "电"
                 ],
-                "resistance": [],
+                "resistance": [
+                  "物理"
+                ],
                 "type": "B"
               }
             ],

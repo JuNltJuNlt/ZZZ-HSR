@@ -50,6 +50,53 @@ const isLowDef = (defense) => {
     return Math.abs((defense || 0) - 476) <= 2;
 };
 
+// ========== 灰度图工具 ==========
+const toGrayscaleDataUrl = (src) => new Promise((resolve) => {
+    if (!src) return resolve(src);
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    img.onload = () => {
+        try {
+            const canvas = document.createElement("canvas");
+            canvas.width = img.naturalWidth || img.width;
+            canvas.height = img.naturalHeight || img.height;
+            if (!canvas.width || !canvas.height) return resolve(src);
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0);
+            const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+            const d = imageData.data;
+            for (let i = 0; i < d.length; i += 4) {
+                const g = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+                d[i] = d[i + 1] = d[i + 2] = g;
+            }
+            ctx.putImageData(imageData, 0, 0);
+            resolve(canvas.toDataURL("image/png"));
+        } catch (e) {
+            // 跨域或 canvas 污染，回退原图
+            resolve(src);
+        }
+    };
+    img.onerror = () => resolve(src);
+    img.src = src;
+});
+
+const applyGrayscaleImages = async () => {
+    if (!document.title.includes("拟境湮灭战")) return;
+    const imgs = Array.from(document.querySelectorAll("img.elem_small"));
+    await Promise.all(imgs.map(async (img) => {
+        if (img.dataset.grayscaled === "1") return;
+        const src = img.getAttribute("src");
+        if (!src) return;
+        const gray = await toGrayscaleDataUrl(src);
+        img.src = gray;
+        img.dataset.grayscaled = "1";
+        // 移除过渡用的透明度，并确保无 filter
+        img.style.opacity = "";
+        img.style.filter = "";
+    }));
+};
+// ==================================
+
 const renderScheduleSelect = () => {
     byId("scheduleSelect").replaceChildren(
         ...skillEntries.map((e, i) => create("option", {
@@ -143,7 +190,9 @@ const renderWeaknessBars = (monster, abnormalValue) => {
                     )
                 });
 
-                const imgStyle = isSkillPage ? { filter: "grayscale(100%)" } : {};
+                // 不再使用 CSS filter（html2canvas 不支持）。
+                // 先以半透明占位，待 applyGrayscaleImages 把 src 换成灰度 dataURL 后恢复。
+                const imgStyle = isSkillPage ? { opacity: "0.85" } : {};
 
                 return create("div", {
                     style: { display: "flex", flexDirection: "column", alignItems: "center" },
@@ -329,6 +378,9 @@ const render = () => {
     });
     
     container.appendChild(bossRow);
+
+    // 异步把属性图标替换为灰度图（html2canvas 不支持 CSS filter，必须在 DOM 层换成灰度像素）
+    applyGrayscaleImages();
 
     setTimeout(() => {
         const wrappers = Array.from(bossRow.children);
