@@ -1952,7 +1952,7 @@
             "resistance": ["物理"]
         },
         {
-            "name":"自律强袭单位·「阔步者」",
+            "name":"「阔步者」",
             "type": "S",
             "category": 4,
             "stun": 3750,
@@ -1976,7 +1976,7 @@
             "resistance": []
         },
         {
-            "name":"异构·以太异体·特里薇亚",
+            "name":"异构·特里薇亚",
             "type": "S",
             "category": 1,
             "stun": 3750,
