@@ -871,7 +871,7 @@
         },
         "62001662": {
           "title": "TBD",
-          "desc": "· 代理人的防御力提升15%，<color=#FF5521>火属性伤害</color>提升30%。\n· <color=#FFFFFF>[击破]</color>或<color=#FFFFFF>[防护]</color>特性的代理人造成的失衡值提升15%。"
+          "desc": "· 代理人的防御力提升20%，<color=#FF5521>火属性伤害</color>提升30%。\n· <color=#FFFFFF>[击破]</color>或<color=#FFFFFF>[锋御]</color>特性的代理人造成的失衡值提升15%。"
         },
         "62001663": {
           "title": "TBD",
@@ -997,7 +997,7 @@
       "layer_buff": {
         "62001662": {
           "title": "TBD",
-          "desc": "· 代理人的防御力提升15%，<color=#FF5521>火属性伤害</color>提升30%。\n· <color=#FFFFFF>[击破]</color>或<color=#FFFFFF>[防护]</color>特性的代理人造成的失衡值提升15%。"
+          "desc": "· 代理人的防御力提升20%，<color=#FF5521>火属性伤害</color>提升30%。\n· <color=#FFFFFF>[击破]</color>或<color=#FFFFFF>[锋御]</color>特性的代理人造成的失衡值提升15%。"
         },
         "62001001": {
           "title": "",

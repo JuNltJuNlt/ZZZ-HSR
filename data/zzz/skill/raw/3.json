@@ -3,7 +3,7 @@
   "name": "拟境湮灭战",
   "version": "3.5.0",
   "banner": "Data/UI/HardCoreBoss/Banner_S3.png",
-  "start_time": "2026-12-11 06:00:00",
+  "start_time": "2026-12-18 06:00:00",
   "end_time": "2027-05-19 05:59:59",
   "unlock_condition": "30070055&1040141061|30070055&1040141195",
   "reward_group": [],
@@ -950,230 +950,12 @@
     }
   },
   "boss": {
-    "100007": {
-      "id": 100007,
-      "name": "异构·僭越者",
-      "icon": null,
-      "image": "",
-      "monster_path": "",
-      "monster_sub_id": 900031732,
-      "avatar_level": 70,
-      "reward_group": [],
-      "tutorial_id": 1100220,
-      "challenge_group_id": 12770026,
-      "mode": {
-        "200013": {
-          "id": 200013,
-          "difficulty": 1,
-          "version": "3.5.0",
-          "battle_id": 0,
-          "time_limit": 0,
-          "avatar_level": 0,
-          "desc": "(Test1)【特殊挑战】在战斗中消耗【破军】击杀1个分身\n【关卡介绍】\n战斗中，首领始终位于常态位面，且最多召唤3轮分身，分身始终位于泄露奇点位面，代理人与目标敌人处于同一位面时，目标敌人为「实体」；处于不同位面时，目标敌人为「虚影」。\n·首领为「实体」时，拥有无法通过常规手段削减的<color=#FFAF2C>【坚毅盾】</color>。护盾存在期间，首领获得<color=#FFAF2C>20%伤害减免</color>，且无法积累失衡值；\n·首领为「虚影」时，不会受到伤害，其【坚毅盾】转化为<color=#FFAF2C>【弱点盾】</color>。<color=#FFAF2C>攻击首领</color>或对其触发<color=#FFAF2C>「招架支援」</color>，均可削减该护盾值。护盾被击破时，首领的<color=#FFAF2C>失衡值立即达到上限</color>；失衡结束后会重新获得<color=#FFAF2C>【坚毅盾】</color>；\n·分身为「实体」时，免疫代理人的攻击，但可以通过触发「招架支援」消耗【破军】来对其造成伤害，且<color=#FFAF2C>分身死亡</color>后，立即削减首领<color=#FFAF2C>50%</color>的【弱点盾】值；\n·分身为「虚影」时，不会受到伤害。\n\n战斗中，闪避首领或分身的<color=#FFAF2C>任意攻击</color>，或者在常态位面触发「招架支援」，可为全队积累<color=#FFAF2C>【破军】</color>，最多叠加<color=#FFAF2C>8层</color>；\n当<color=#FFAF2C>【破军】</color>叠加<color=#FFAF2C>3层</color>及以上层数时，特殊技能按钮激活，点击后代理人会进入<color=#FFAF2C>泄露奇点位面</color>；\n在泄露奇点位面，每对首领触发一次「招架支援」，可消耗1层【破军】，使首领发生部位破坏，并<color=#FFAF2C>大幅削减其护盾值</color>；每对分身触发一次「招架支援」，可消耗1层【破军】，使分身发生部位破坏，并对其造成<color=#FFAF2C>大量伤害</color>；\n代理人最多可在泄露奇点位面停留<color=#FFAF2C>15秒</color>，达到时限或提前再次点击特殊技能按钮，将返回<color=#FFAF2C>常态位面</color>。返回常态位面后，会重置<color=#FFAF2C>【破军】</color>层数。\n",
-          "medal_id": 0,
-          "config_id": 600525,
-          "quest_id": 12770020,
-          "zone_type": 201,
-          "zone": {
-            "7000173": {
-              "name": "异构·僭越者",
-              "stage_num": 1,
-              "monster_level": 70,
-              "layer_buff": {
-                "8001013": {
-                  "title": "",
-                  "desc": "星辉比利：贯穿伤害提升"
-                },
-                "8001014": {
-                  "title": "",
-                  "desc": "柏妮思：异常精通大幅提升"
-                },
-                "8001015": {
-                  "title": "",
-                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
-                },
-                "8001016": {
-                  "title": "",
-                  "desc": "塞维里安：造成的伤害大幅提升"
-                },
-                "8001017": {
-                  "title": "",
-                  "desc": "普罗米娅：异常和异放伤害大幅提升"
-                },
-                "8001018": {
-                  "title": "",
-                  "desc": "卡芙卡：异常和紊乱伤害大幅提升"
-                }
-              },
-              "layer_room": {
-                "70702086": {
-                  "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HollowHeretics.png",
-                  "monster_list": {
-                    "31732": {
-                      "id": 40012,
-                      "name": "以太异体·特里薇亚",
-                      "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowVenger.png",
-                      "element": {
-                        "ice": 0,
-                        "fire": 0,
-                        "electric": 0,
-                        "ether": 0,
-                        "physical": 0,
-                        "wind": 0
-                      },
-                      "stats": {
-                        "hp": 21773347.20864,
-                        "attack": 2347.636363636364,
-                        "defence": 952.8000000000001,
-                        "stun": 20430.9,
-                        "attribute_infliction": 0.0
-                      }
-                    }
-                  },
-                  "monster_weakness": {},
-                  "monster_resistance": {},
-                  "waves_num": 1
-                }
-              },
-              "goal_type": 0,
-              "s_rank_goal": 150,
-              "a_rank_goal": 210,
-              "b_rank_goal": 300,
-              "selectable_buff": {
-                "69013101": {
-                  "title": "掠火",
-                  "desc": "· 代理人使敌人进入属性异常状态后，其全属性伤害抗性降低<color=#2BAD00>10%</color>，<color=#FE437E>以太伤害抗性</color>降低<color=#2BAD00>10%</color>，持续15秒，重复触发刷新持续时间。\n· 代理人造成的属性异常伤害<color=#2BAD00>提升15%</color>，异放伤害<color=#2BAD00>提升15%</color>，[连携技]、[终结技]造成的属性异常积蓄值<color=#2BAD00>提升20%</color>。"
-                },
-                "69010301": {
-                  "title": "异象",
-                  "desc": "· 代理人的属性异常积蓄效率<color=#2BAD00>提升20%</color>。\n· 对敌人施加<color=#FFFFFF>属性异常</color>效果时，全队<color=#2BAD00>提升60点异常精通</color>，<color=#FFFFFF>紊乱</color>造成的伤害<color=#2BAD00>提升40%</color>，持续15秒。"
-                },
-                "69011301": {
-                  "title": "凝神",
-                  "desc": "· 代理人的生命值上限<color=#2BAD00>提升30%</color>，终结技造成的伤害<color=#2BAD00>提升40%</color>。\n· 代理人释放终结技后，能量和闪能获得效率 <color=#2BAD00>提升15%</color>，<color=#FE437E>以太属性伤害</color>和<color=#98EFF0>冰属性伤害</color><color=#2BAD00>提升40%</color>，持续20秒。"
-                },
-                "69012702": {
-                  "title": "淬体",
-                  "desc": "· 代理人造成的伤害<color=#2BAD00>提升20%</color>，攻击命中敌人时，无视其<color=#2BAD00>10%</color>的全伤害抗性。\n· [强攻]特性的代理人攻击力<color=#2BAD00>提升20%</color>，[普通攻击]造成的伤害<color=#2BAD00>提升40%</color>，并无视敌人<color=#2BAD00>20%</color>的防御力。"
-                }
-              }
-            }
-          }
-        },
-        "200014": {
-          "id": 200014,
-          "difficulty": 2,
-          "version": "3.5.0",
-          "battle_id": 0,
-          "time_limit": 0,
-          "avatar_level": 0,
-          "desc": "(Test1)【特殊挑战】在战斗中消耗【破军】击杀1个分身\n【关卡介绍】\n战斗中，首领始终位于常态位面，且最多召唤3轮分身，分身始终位于泄露奇点位面，代理人与目标敌人处于同一位面时，目标敌人为「实体」；处于不同位面时，目标敌人为「虚影」。\n·首领为「实体」时，拥有无法通过常规手段削减的<color=#FFAF2C>【坚毅盾】</color>。护盾存在期间，首领获得<color=#FFAF2C>20%伤害减免</color>，且无法积累失衡值；\n·首领为「虚影」时，不会受到伤害，其【坚毅盾】转化为<color=#FFAF2C>【弱点盾】</color>。<color=#FFAF2C>攻击首领</color>或对其触发<color=#FFAF2C>「招架支援」</color>，均可削减该护盾值。护盾被击破时，首领的<color=#FFAF2C>失衡值立即达到上限</color>；失衡结束后会重新获得<color=#FFAF2C>【坚毅盾】</color>；\n·分身为「实体」时，免疫代理人的攻击，但可以通过触发「招架支援」消耗【破军】来对其造成伤害，且<color=#FFAF2C>分身死亡</color>后，立即削减首领<color=#FFAF2C>50%</color>的【弱点盾】值；\n·分身为「虚影」时，不会受到伤害。\n\n战斗中，闪避首领或分身的<color=#FFAF2C>任意攻击</color>，或者在常态位面触发「招架支援」，可为全队积累<color=#FFAF2C>【破军】</color>，最多叠加<color=#FFAF2C>8层</color>；\n当<color=#FFAF2C>【破军】</color>叠加<color=#FFAF2C>3层</color>及以上层数时，特殊技能按钮激活，点击后代理人会进入<color=#FFAF2C>泄露奇点位面</color>；\n在泄露奇点位面，每对首领触发一次「招架支援」，可消耗1层【破军】，使首领发生部位破坏，并<color=#FFAF2C>大幅削减其护盾值</color>；每对分身触发一次「招架支援」，可消耗1层【破军】，使分身发生部位破坏，并对其造成<color=#FFAF2C>大量伤害</color>；\n代理人最多可在泄露奇点位面停留<color=#FFAF2C>15秒</color>，达到时限或提前再次点击特殊技能按钮，将返回<color=#FFAF2C>常态位面</color>。返回常态位面后，会重置<color=#FFAF2C>【破军】</color>层数。",
-          "medal_id": 0,
-          "config_id": 600526,
-          "quest_id": 12770021,
-          "zone_type": 201,
-          "zone": {
-            "7000174": {
-              "name": "异构·僭越者",
-              "stage_num": 1,
-              "monster_level": 70,
-              "layer_buff": {
-                "8001013": {
-                  "title": "",
-                  "desc": "星辉比利：贯穿伤害提升"
-                },
-                "8001014": {
-                  "title": "",
-                  "desc": "柏妮思：异常精通大幅提升"
-                },
-                "8001015": {
-                  "title": "",
-                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
-                },
-                "8001016": {
-                  "title": "",
-                  "desc": "塞维里安：造成的伤害大幅提升"
-                },
-                "8001017": {
-                  "title": "",
-                  "desc": "普罗米娅：异常和异放伤害大幅提升"
-                },
-                "8001018": {
-                  "title": "",
-                  "desc": "卡芙卡：异常和紊乱伤害大幅提升"
-                },
-                "3017012": {
-                  "title": "",
-                  "desc": ""
-                },
-                "3017009": {
-                  "title": "",
-                  "desc": ""
-                }
-              },
-              "layer_room": {
-                "70702087": {
-                  "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HollowHeretics.png",
-                  "monster_list": {
-                    "31732": {
-                      "id": 40012,
-                      "name": "以太异体·特里薇亚",
-                      "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowVenger.png",
-                      "element": {
-                        "ice": 0,
-                        "fire": 0,
-                        "electric": 0,
-                        "ether": 0,
-                        "physical": 0,
-                        "wind": 0
-                      },
-                      "stats": {
-                        "hp": 36288127.21958999,
-                        "attack": 4695.272727272728,
-                        "defence": 952.8000000000001,
-                        "stun": 20430.9,
-                        "attribute_infliction": 0.0
-                      }
-                    }
-                  },
-                  "monster_weakness": {},
-                  "monster_resistance": {},
-                  "waves_num": 1
-                }
-              },
-              "goal_type": 1,
-              "s_rank_goal": 0,
-              "a_rank_goal": 1,
-              "b_rank_goal": 4,
-              "selectable_buff": {
-                "69013101": {
-                  "title": "掠火",
-                  "desc": "· 代理人使敌人进入属性异常状态后，其全属性伤害抗性降低<color=#2BAD00>10%</color>，<color=#FE437E>以太伤害抗性</color>降低<color=#2BAD00>10%</color>，持续15秒，重复触发刷新持续时间。\n· 代理人造成的属性异常伤害<color=#2BAD00>提升15%</color>，异放伤害<color=#2BAD00>提升15%</color>，[连携技]、[终结技]造成的属性异常积蓄值<color=#2BAD00>提升20%</color>。"
-                },
-                "69010301": {
-                  "title": "异象",
-                  "desc": "· 代理人的属性异常积蓄效率<color=#2BAD00>提升20%</color>。\n· 对敌人施加<color=#FFFFFF>属性异常</color>效果时，全队<color=#2BAD00>提升60点异常精通</color>，<color=#FFFFFF>紊乱</color>造成的伤害<color=#2BAD00>提升40%</color>，持续15秒。"
-                },
-                "69011301": {
-                  "title": "凝神",
-                  "desc": "· 代理人的生命值上限<color=#2BAD00>提升30%</color>，终结技造成的伤害<color=#2BAD00>提升40%</color>。\n· 代理人释放终结技后，能量和闪能获得效率 <color=#2BAD00>提升15%</color>，<color=#FE437E>以太属性伤害</color>和<color=#98EFF0>冰属性伤害</color><color=#2BAD00>提升40%</color>，持续20秒。"
-                },
-                "69012702": {
-                  "title": "淬体",
-                  "desc": "· 代理人造成的伤害<color=#2BAD00>提升20%</color>，攻击命中敌人时，无视其<color=#2BAD00>10%</color>的全伤害抗性。\n· [强攻]特性的代理人攻击力<color=#2BAD00>提升20%</color>，[普通攻击]造成的伤害<color=#2BAD00>提升40%</color>，并无视敌人<color=#2BAD00>20%</color>的防御力。"
-                }
-              }
-            }
-          }
-        }
-      }
-    },
     "100008": {
       "id": 100008,
       "name": "异构·变节者",
       "icon": null,
-      "image": "",
-      "monster_path": "",
+      "image": "UI/Sprite/A1DynamicLoad/HardCoreBossBattle/UnPacker/HardCore_Monster_Isolde.png",
+      "monster_path": "HardCore/HardCore_Monster_Isolde",
       "monster_sub_id": 900031215,
       "avatar_level": 70,
       "reward_group": [],
@@ -1187,7 +969,7 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "(Test1)【特殊挑战】在战斗中打断所有换弹动作\n【关卡介绍】\n战斗中，代理人可用闪避次数增加1次；「异构·变节者」拥有资源<color=#FFAF2C>子弹</color>。\n在非秽盾期间,首领敌人使用黄光攻击时受到攻击会恢复部分<color=#FFAF2C>失衡值</color>。代理人触发「闪避反击」应对手枪攻击时，可以减少首领敌人的子弹，并且增加秽盾期间的易伤效果，该效果可叠加。当首领敌人的<color=#FFAF2C>子弹</color>未满且仍有剩余时，会使用<color=#FFAF2C>快速换弹</color>，若换弹完成将恢复4颗<color=#FFAF2C>子弹</color>，快速换弹期间攻击首领敌人即可将其打断；\n首领敌人没有子弹时，会使用<color=#FFAF2C>慢速换弹</color>，换弹完成后恢复15颗<color=#FFAF2C>子弹</color>，慢速换弹期间只有「支援突击」或「终结技」能够将其打断。首领敌人失衡值积累满后直接清空失衡状态<color=#FFAF2C>进入秽盾状态</color>，秽盾状态期间首领敌人拥有额外的易伤效果。在秽盾期间首领敌人受到<color=#FFAF2C>「闪避反击」或「支援突击」</color>攻击可以增加<color=#FFAF2C>「秽盾净除」</color>伤害，该效果可叠加。",
+          "desc": "【应对方式】\n连续「闪避反击」快速削减秽弹，并打断其换弹；在其失衡值满后的秽盾状态中全力输出。\n\n【特殊挑战】\n首次进入战斗后35秒内清空异构·「变节者」的秽弹。\n\n【关卡介绍】\n战斗中，异构·「变节者」拥有秽弹期间无法积累失衡值；代理人以<color=#FFAF2C>「闪避反击」</color>应对手枪攻击可减少其秽弹，并叠加秽盾期间的易伤效果；代理人可用闪避次数增加一次。首领在换弹期间获得护盾：快速换弹可被任意攻击打断；慢速换弹仅可被<color=#FFAF2C>「特殊技」</color>、<color=#FFAF2C>「终结技」</color>或<color=#FFAF2C>「支援突击」</color>打断。首领失衡值满后直接进入秽盾状态并获得额外易伤，期间受到<color=#FFAF2C>「闪避反击」</color>或<color=#FFAF2C>「支援突击」</color>时，可叠加提升<color=#FFAF2C>「秽盾净除」</color>伤害。",
           "medal_id": 0,
           "config_id": 600527,
           "quest_id": 12770022,
@@ -1206,21 +988,9 @@
                   "title": "",
                   "desc": "柏妮思：异常精通大幅提升"
                 },
-                "8001015": {
-                  "title": "",
-                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
-                },
-                "8001016": {
-                  "title": "",
-                  "desc": "塞维里安：造成的伤害大幅提升"
-                },
                 "8001017": {
                   "title": "",
                   "desc": "普罗米娅：异常和异放伤害大幅提升"
-                },
-                "8001018": {
-                  "title": "",
-                  "desc": "卡芙卡：异常和紊乱伤害大幅提升"
                 }
               },
               "layer_room": {
@@ -1240,8 +1010,8 @@
                         "wind": 0
                       },
                       "stats": {
-                        "hp": 31602469.109625,
-                        "attack": 2347.636363636364,
+                        "hp": 24360414.31575,
+                        "attack": 1760.727272727273,
                         "defence": 952.8000000000001,
                         "stun": 10551.03,
                         "attribute_infliction": 0.0
@@ -1285,8 +1055,8 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "(Test1)【特殊挑战】在战斗中打断所有换弹动作\n【关卡介绍】\n战斗中，代理人可用闪避次数增加1次；「异构·变节者」拥有资源<color=#FFAF2C>子弹</color>。\n在非秽盾期间,首领敌人使用黄光攻击时受到攻击会恢复部分<color=#FFAF2C>失衡值</color>。代理人触发「闪避反击」应对手枪攻击时，可以减少首领敌人的子弹，并且增加秽盾期间的易伤效果，该效果可叠加。当首领敌人的<color=#FFAF2C>子弹</color>未满且仍有剩余时，会使用<color=#FFAF2C>快速换弹</color>，若换弹完成将恢复4颗<color=#FFAF2C>子弹</color>，快速换弹期间攻击首领敌人即可将其打断；\n首领敌人没有子弹时，会使用<color=#FFAF2C>慢速换弹</color>，换弹完成后恢复15颗<color=#FFAF2C>子弹</color>，慢速换弹期间只有「支援突击」或「终结技」能够将其打断。首领敌人失衡值积累满后直接清空失衡状态<color=#FFAF2C>进入秽盾状态</color>，秽盾状态期间首领敌人拥有额外的易伤效果。在秽盾期间首领敌人受到<color=#FFAF2C>「闪避反击」或「支援突击」</color>攻击可以增加<color=#FFAF2C>「秽盾净除」</color>伤害，该效果可叠加。",
-          "medal_id": 0,
+          "desc": "【应对方式】\n连续<color=#FFAF2C>「闪避反击」</color>快速削减秽弹，并打断其换弹；在其失衡值满后的秽盾状态中全力输出。\n\n【特殊挑战】\n首次进入战斗后35秒内清空异构·「变节者」的秽弹\n\n【关卡介绍】\n战斗中，异构·「变节者」拥有秽弹期间无法积累失衡值；代理人以<color=#FFAF2C>「闪避反击」</color>应对手枪攻击可减少其秽弹，并叠加秽盾期间的易伤效果；代理人可用闪避次数增加一次。首领在换弹期间获得护盾：快速换弹可被任意攻击打断；慢速换弹仅可被<color=#FFAF2C>「特殊技」</color>、<color=#FFAF2C>「终结技」</color>或<color=#FFAF2C>「支援突击」</color>打断。首领失衡值满后直接进入秽盾状态并获得额外易伤，期间受到<color=#FFAF2C>「闪避反击」</color>或<color=#FFAF2C>「支援突击」</color>时，可叠加提升<color=#FFAF2C>「秽盾净除」</color>伤害。",
+          "medal_id": 20002,
           "config_id": 600528,
           "quest_id": 12770023,
           "zone_type": 201,
@@ -1304,21 +1074,9 @@
                   "title": "",
                   "desc": "柏妮思：异常精通大幅提升"
                 },
-                "8001015": {
-                  "title": "",
-                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
-                },
-                "8001016": {
-                  "title": "",
-                  "desc": "塞维里安：造成的伤害大幅提升"
-                },
                 "8001017": {
                   "title": "",
                   "desc": "普罗米娅：异常和异放伤害大幅提升"
-                },
-                "8001018": {
-                  "title": "",
-                  "desc": "卡芙卡：异常和紊乱伤害大幅提升"
                 },
                 "3017012": {
                   "title": "",
@@ -1346,8 +1104,8 @@
                         "wind": 0
                       },
                       "stats": {
-                        "hp": 52670264.873624995,
-                        "attack": 4695.272727272728,
+                        "hp": 40600173.5505,
+                        "attack": 3521.454545454546,
                         "defence": 952.8000000000001,
                         "stun": 10551.03,
                         "attribute_infliction": 0.0
@@ -1386,12 +1144,206 @@
         }
       }
     },
+    "100007": {
+      "id": 100007,
+      "name": "异构·僭越者",
+      "icon": null,
+      "image": "UI/Sprite/A1DynamicLoad/HardCoreBossBattle/UnPacker/HardCore_Monster_HollowVenger.png",
+      "monster_path": "HardCore/HardCore_Monster_HollowVenger",
+      "monster_sub_id": 900031732,
+      "avatar_level": 70,
+      "reward_group": [],
+      "tutorial_id": 1100220,
+      "challenge_group_id": 12770026,
+      "mode": {
+        "200013": {
+          "id": 200013,
+          "difficulty": 1,
+          "version": "3.5.0",
+          "battle_id": 0,
+          "time_limit": 0,
+          "avatar_level": 0,
+          "desc": "【应对方式】\n·在<color=#FFAF2C>常态位面</color>触发<color=#FFAF2C>「极限闪避」</color>或<color=#FFAF2C>「招架支援」</color>叠加<color=#FFAF2C>「破军」</color>层数；\n·使用特殊技能进入<color=#FFAF2C>泄露奇点位面</color>，触发<color=#FFAF2C>「招架支援」</color>消耗「破军」快速破盾；\n·破盾后切回<color=#FFAF2C>常态位面</color>打失衡爆发。\n\n【特殊挑战】\n在战斗中消耗「破军」击杀1个「替身」\n\n【关卡介绍】\n战斗中，首领始终位于<color=#FFAF2C>常态位面</color>，且最多召唤3轮「替身」，「替身」始终位于<color=#FFAF2C>泄露奇点位面</color>，代理人与目标敌人处于同一位面时，目标敌人为「实体」状态；处于不同位面时，目标敌人为「虚影」状态。\n·首领为「实体」时，拥有无法通过常规手段削减的<color=#FFAF2C>护盾</color>。护盾存在期间，首领获得20%伤害减免，且无法积累失衡值；\n·首领为「虚影」时，<color=#FFAF2C>攻击首领</color>或对其触发<color=#FFAF2C>「招架支援」</color>，均可削减该护盾值。护盾被击破时，触发「活性转化」，削减首领10%的生命值，且失衡值立即达到上限；失衡结束后会重新获得护盾；\n·「替身」为「实体」时，免疫代理人的攻击，但可以通过触发<color=#FFAF2C>「招架支援」</color>消耗「破军」来对其造成伤害，且「替身」死亡后，立即削减首领<color=#FFAF2C>50%</color>的护盾值；\n·「替身」为「虚影」时，不会受到伤害。\n \n战斗中，成功触发<color=#FFAF2C>「极限闪避」</color>，或者在常态位面触发<color=#FFAF2C>「招架支援」</color>，可为全队积累1层<color=#FFAF2C>「破军」</color>，<color=#FFAF2C>「连携招架」</color>可积累2层<color=#FFAF2C>「破军」</color>，最多叠加<color=#FFAF2C>12层</color>；\n当<color=#FFAF2C>「破军」</color>叠加<color=#FFAF2C>3层</color>及以上时，特殊技能按钮激活，点击后代理人会进入<color=#FFAF2C>泄露奇点位面</color>；\n在泄露奇点位面，每对首领触发一次<color=#FFAF2C>「招架支援」</color>，即可消耗1层「破军」，使首领发生部位破坏，<color=#FFAF2C>大幅削减其护盾值</color>；每对「替身」触发一次<color=#FFAF2C>「招架支援」</color>，可消耗1层「破军」，使「替身」发生部位破坏，对其造成<color=#FFAF2C>大量伤害</color>；<color=#FFAF2C>「连携招架」</color>效率翻倍；\n代理人最多可在泄露奇点位面停留<color=#FFAF2C>15秒</color>，达到时限或提前再次点击特殊技能按钮，将返回<color=#FFAF2C>常态位面</color>。返回常态位面后，会重置<color=#FFAF2C>「破军」</color>层数。\n\n若击杀「替身」，则首领下次失衡状态期间，受到的暴击伤害提升<color=#FFAF2C>30%</color>。",
+          "medal_id": 0,
+          "config_id": 600525,
+          "quest_id": 12770020,
+          "zone_type": 201,
+          "zone": {
+            "7000173": {
+              "name": "异构·僭越者",
+              "stage_num": 1,
+              "monster_level": 70,
+              "layer_buff": {
+                "8001013": {
+                  "title": "",
+                  "desc": "星辉比利：贯穿伤害提升"
+                },
+                "8001014": {
+                  "title": "",
+                  "desc": "柏妮思：异常精通大幅提升"
+                },
+                "8001017": {
+                  "title": "",
+                  "desc": "普罗米娅：异常和异放伤害大幅提升"
+                }
+              },
+              "layer_room": {
+                "70702086": {
+                  "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HollowHeretics.png",
+                  "monster_list": {
+                    "31732": {
+                      "id": 40021,
+                      "name": "异构·特里薇亚",
+                      "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowHeretics.png",
+                      "element": {
+                        "ice": 0,
+                        "fire": 0,
+                        "electric": 0,
+                        "ether": 0,
+                        "physical": 0,
+                        "wind": 0
+                      },
+                      "stats": {
+                        "hp": 19657932.798285,
+                        "attack": 1760.727272727273,
+                        "defence": 952.8000000000001,
+                        "stun": 20430.9,
+                        "attribute_infliction": 0.0
+                      }
+                    }
+                  },
+                  "monster_weakness": {},
+                  "monster_resistance": {},
+                  "waves_num": 1
+                }
+              },
+              "goal_type": 0,
+              "s_rank_goal": 150,
+              "a_rank_goal": 210,
+              "b_rank_goal": 300,
+              "selectable_buff": {
+                "69013101": {
+                  "title": "掠火",
+                  "desc": "· 代理人使敌人进入属性异常状态后，其全属性伤害抗性降低<color=#2BAD00>10%</color>，<color=#FE437E>以太伤害抗性</color>降低<color=#2BAD00>10%</color>，持续15秒，重复触发刷新持续时间。\n· 代理人造成的属性异常伤害<color=#2BAD00>提升15%</color>，异放伤害<color=#2BAD00>提升15%</color>，[连携技]、[终结技]造成的属性异常积蓄值<color=#2BAD00>提升20%</color>。"
+                },
+                "69010301": {
+                  "title": "异象",
+                  "desc": "· 代理人的属性异常积蓄效率<color=#2BAD00>提升20%</color>。\n· 对敌人施加<color=#FFFFFF>属性异常</color>效果时，全队<color=#2BAD00>提升60点异常精通</color>，<color=#FFFFFF>紊乱</color>造成的伤害<color=#2BAD00>提升40%</color>，持续15秒。"
+                },
+                "69011301": {
+                  "title": "凝神",
+                  "desc": "· 代理人的生命值上限<color=#2BAD00>提升30%</color>，终结技造成的伤害<color=#2BAD00>提升40%</color>。\n· 代理人释放终结技后，能量和闪能获得效率 <color=#2BAD00>提升15%</color>，<color=#FE437E>以太属性伤害</color>和<color=#98EFF0>冰属性伤害</color><color=#2BAD00>提升40%</color>，持续20秒。"
+                },
+                "69012702": {
+                  "title": "淬体",
+                  "desc": "· 代理人造成的伤害<color=#2BAD00>提升20%</color>，攻击命中敌人时，无视其<color=#2BAD00>10%</color>的全伤害抗性。\n· [强攻]特性的代理人攻击力<color=#2BAD00>提升20%</color>，[普通攻击]造成的伤害<color=#2BAD00>提升40%</color>，并无视敌人<color=#2BAD00>20%</color>的防御力。"
+                }
+              }
+            }
+          }
+        },
+        "200014": {
+          "id": 200014,
+          "difficulty": 2,
+          "version": "3.5.0",
+          "battle_id": 0,
+          "time_limit": 0,
+          "avatar_level": 0,
+          "desc": "【应对方式】\n·在<color=#FFAF2C>常态位面</color>触发<color=#FFAF2C>「极限闪避」</color>或<color=#FFAF2C>「招架支援」</color>叠加<color=#FFAF2C>「破军」</color>层数；\n·使用特殊技能进入<color=#FFAF2C>泄露奇点位面</color>，触发<color=#FFAF2C>「招架支援」</color>消耗「破军」快速破盾；\n·破盾后切回<color=#FFAF2C>常态位面</color>打失衡爆发。\n\n【特殊挑战】\n在战斗中消耗「破军」击杀1个「替身」\n\n【关卡介绍】\n战斗中，首领始终位于<color=#FFAF2C>常态位面</color>，且最多召唤3轮「替身」，「替身」始终位于<color=#FFAF2C>泄露奇点位面</color>，代理人与目标敌人处于同一位面时，目标敌人为「实体」状态；处于不同位面时，目标敌人为「虚影」状态。\n·首领为「实体」时，拥有无法通过常规手段削减的<color=#FFAF2C>护盾</color>。护盾存在期间，首领获得20%伤害减免，且无法积累失衡值；\n·首领为「虚影」时，<color=#FFAF2C>攻击首领</color>或对其触发<color=#FFAF2C>「招架支援」</color>，均可削减该护盾值。护盾被击破时，触发「活性转化」，削减首领10%的生命值，且失衡值立即达到上限；失衡结束后会重新获得护盾；\n·「替身」为「实体」时，免疫代理人的攻击，但可以通过触发<color=#FFAF2C>「招架支援」</color>消耗「破军」来对其造成伤害，且「替身」死亡后，立即削减首领<color=#FFAF2C>50%</color>的护盾值；\n·「替身」为「虚影」时，不会受到伤害。\n \n战斗中，成功触发<color=#FFAF2C>「极限闪避」</color>，或者在常态位面触发<color=#FFAF2C>「招架支援」</color>，可为全队积累1层<color=#FFAF2C>「破军」</color>，<color=#FFAF2C>「连携招架」</color>可积累2层<color=#FFAF2C>「破军」</color>，最多叠加<color=#FFAF2C>12层</color>；\n当<color=#FFAF2C>「破军」</color>叠加<color=#FFAF2C>3层</color>及以上时，特殊技能按钮激活，点击后代理人会进入<color=#FFAF2C>泄露奇点位面</color>；\n在泄露奇点位面，每对首领触发一次<color=#FFAF2C>「招架支援」</color>，即可消耗1层「破军」，使首领发生部位破坏，<color=#FFAF2C>大幅削减其护盾值</color>；每对「替身」触发一次<color=#FFAF2C>「招架支援」</color>，可消耗1层「破军」，使「替身」发生部位破坏，对其造成<color=#FFAF2C>大量伤害</color>；<color=#FFAF2C>「连携招架」</color>效率翻倍；\n代理人最多可在泄露奇点位面停留<color=#FFAF2C>15秒</color>，达到时限或提前再次点击特殊技能按钮，将返回<color=#FFAF2C>常态位面</color>。返回常态位面后，会重置<color=#FFAF2C>「破军」</color>层数。\n\n若击杀「替身」，则首领下次失衡状态期间，受到的暴击伤害提升<color=#FFAF2C>30%</color>。",
+          "medal_id": 20001,
+          "config_id": 600526,
+          "quest_id": 12770021,
+          "zone_type": 201,
+          "zone": {
+            "7000174": {
+              "name": "异构·僭越者",
+              "stage_num": 1,
+              "monster_level": 70,
+              "layer_buff": {
+                "8001013": {
+                  "title": "",
+                  "desc": "星辉比利：贯穿伤害提升"
+                },
+                "8001014": {
+                  "title": "",
+                  "desc": "柏妮思：异常精通大幅提升"
+                },
+                "8001017": {
+                  "title": "",
+                  "desc": "普罗米娅：异常和异放伤害大幅提升"
+                },
+                "3017012": {
+                  "title": "",
+                  "desc": ""
+                },
+                "3017009": {
+                  "title": "",
+                  "desc": ""
+                }
+              },
+              "layer_room": {
+                "70702087": {
+                  "monster_icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HollowHeretics.png",
+                  "monster_list": {
+                    "31732": {
+                      "id": 40021,
+                      "name": "异构·特里薇亚",
+                      "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowHeretics.png",
+                      "element": {
+                        "ice": 0,
+                        "fire": 0,
+                        "electric": 0,
+                        "ether": 0,
+                        "physical": 0,
+                        "wind": 0
+                      },
+                      "stats": {
+                        "hp": 32763613.727879997,
+                        "attack": 3521.454545454546,
+                        "defence": 952.8000000000001,
+                        "stun": 20430.9,
+                        "attribute_infliction": 0.0
+                      }
+                    }
+                  },
+                  "monster_weakness": {},
+                  "monster_resistance": {},
+                  "waves_num": 1
+                }
+              },
+              "goal_type": 1,
+              "s_rank_goal": 0,
+              "a_rank_goal": 1,
+              "b_rank_goal": 4,
+              "selectable_buff": {
+                "69013101": {
+                  "title": "掠火",
+                  "desc": "· 代理人使敌人进入属性异常状态后，其全属性伤害抗性降低<color=#2BAD00>10%</color>，<color=#FE437E>以太伤害抗性</color>降低<color=#2BAD00>10%</color>，持续15秒，重复触发刷新持续时间。\n· 代理人造成的属性异常伤害<color=#2BAD00>提升15%</color>，异放伤害<color=#2BAD00>提升15%</color>，[连携技]、[终结技]造成的属性异常积蓄值<color=#2BAD00>提升20%</color>。"
+                },
+                "69010301": {
+                  "title": "异象",
+                  "desc": "· 代理人的属性异常积蓄效率<color=#2BAD00>提升20%</color>。\n· 对敌人施加<color=#FFFFFF>属性异常</color>效果时，全队<color=#2BAD00>提升60点异常精通</color>，<color=#FFFFFF>紊乱</color>造成的伤害<color=#2BAD00>提升40%</color>，持续15秒。"
+                },
+                "69011301": {
+                  "title": "凝神",
+                  "desc": "· 代理人的生命值上限<color=#2BAD00>提升30%</color>，终结技造成的伤害<color=#2BAD00>提升40%</color>。\n· 代理人释放终结技后，能量和闪能获得效率 <color=#2BAD00>提升15%</color>，<color=#FE437E>以太属性伤害</color>和<color=#98EFF0>冰属性伤害</color><color=#2BAD00>提升40%</color>，持续20秒。"
+                },
+                "69012702": {
+                  "title": "淬体",
+                  "desc": "· 代理人造成的伤害<color=#2BAD00>提升20%</color>，攻击命中敌人时，无视其<color=#2BAD00>10%</color>的全伤害抗性。\n· [强攻]特性的代理人攻击力<color=#2BAD00>提升20%</color>，[普通攻击]造成的伤害<color=#2BAD00>提升40%</color>，并无视敌人<color=#2BAD00>20%</color>的防御力。"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "100009": {
       "id": 100009,
-      "name": "异构·魔神黄金邦布",
+      "name": "异构·缄枢",
       "icon": null,
-      "image": "",
-      "monster_path": "",
+      "image": "UI/Sprite/A1DynamicLoad/HardCoreBossBattle/UnPacker/HardCore_Monster_BlackMazingerGoldenBomb.png",
+      "monster_path": "HardCore/HardCore_Monster_BlackMazingerGoldenBomb",
       "monster_sub_id": 900031367,
       "avatar_level": 70,
       "reward_group": [],
@@ -1405,14 +1357,14 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "(Test1)【特殊挑战】在单局战斗中击败「异构·魔神黄金邦布」，并使其陷入同一种属性异常累积超过5次\n\n【关卡介绍】\n战斗中，首领敌人<color=#FFAF2C>全程无法积累失衡值</color>，且初始享有<color=#FFAF2C>高额伤害减免</color>。首领首次承受属性异常效果后会<color=#FFAF2C>学习</color>该属性：免疫重复触发该属性异常，且其他属性异常所需积蓄值<color=#FFAF2C>提高</color>，同时领悟该属性能力，并在后续战斗流程中施展此属性的技能。\n每种学习的属性能力会有不同的技能效果和应对手段，合理选择首领承受的<color=#FFAF2C>属性异常类型及顺序</color>，将是战胜它的关键！\n习得<color=#FFAF2C>3种不同属性能力</color>后，首领将解除全部异常属性免疫；此时再对其施加<color=#FFAF2C>任意属性异常效果</color>，首领将陷入<color=#FFAF2C>「过载状态」</color>并受到最大生命值的百分比伤害，清除所有伤害减免效果和属性异常积蓄值上限加成。\n在此之后，「过载状态」外每使首领陷入5次<color=#FFAF2C>任意属性异常效果</color>，均能再次触发其<color=#FFAF2C>「过载状态」</color>。",
+          "desc": "【特殊挑战】在单局战斗中使「异构·缄枢」陷入1次瘫痪状态\n\n【关卡介绍】\n选取<color=#FFAF2C>3种不同属性的代理人阵容</color>进行挑战能够有效应对首领机制。\n适合<IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>[异常]</color>特性的代理人挑战。\n战斗中，首领敌人<color=#FFAF2C>无法通过常规手段进入失衡状态</color>，且初始享有<color=#FFAF2C>高额伤害减免</color>。首领首次承受某个属性异常效果后会<color=#FFAF2C>学习</color>该属性：免疫重复触发该属性异常，其他属性异常所需积蓄值<color=#FFAF2C>显著提高</color>，同时在后续战斗流程中施展此属性能力。\n合理选择首领承受的<color=#FFAF2C>属性异常的顺序和时机</color>，将是战胜它的关键！\n习得<color=#FFAF2C>3种不同属性能力</color>后，首领将解除全部异常属性免疫；此时再对其施加<color=#FFAF2C>任意属性异常效果</color>，首领将陷入<color=#FFAF2C>「过载状态」</color>并受到最大生命值的百分比伤害，清除所有伤害减免效果和属性异常积蓄值上限加成。\n在此之后，「过载状态」外每使首领陷入5次<color=#FFAF2C>任意属性异常效果</color>，均能再次触发其<color=#FFAF2C>「过载状态」</color>。",
           "medal_id": 0,
           "config_id": 600529,
           "quest_id": 12770024,
           "zone_type": 201,
           "zone": {
             "7000177": {
-              "name": "异构·魔神黄金邦布",
+              "name": "异构·缄枢",
               "stage_num": 1,
               "monster_level": 70,
               "layer_buff": {
@@ -1424,21 +1376,9 @@
                   "title": "",
                   "desc": "柏妮思：异常精通大幅提升"
                 },
-                "8001015": {
-                  "title": "",
-                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
-                },
-                "8001016": {
-                  "title": "",
-                  "desc": "塞维里安：造成的伤害大幅提升"
-                },
                 "8001017": {
                   "title": "",
                   "desc": "普罗米娅：异常和异放伤害大幅提升"
-                },
-                "8001018": {
-                  "title": "",
-                  "desc": "卡芙卡：异常和紊乱伤害大幅提升"
                 }
               },
               "layer_room": {
@@ -1458,8 +1398,8 @@
                         "wind": 0
                       },
                       "stats": {
-                        "hp": 26029176.43113,
-                        "attack": 2347.636363636364,
+                        "hp": 28439966.06442,
+                        "attack": 1572.9163636363637,
                         "defence": 952.8000000000001,
                         "stun": 19006.8,
                         "attribute_infliction": 0.0
@@ -1503,14 +1443,14 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "(Test1)【特殊挑战】在单局战斗中击败「异构·魔神黄金邦布」，并使其陷入同一种属性异常累积超过5次\n\n【关卡介绍】\n战斗中，首领敌人<color=#FFAF2C>全程无法积累失衡值</color>，且初始享有<color=#FFAF2C>高额伤害减免</color>。首领首次承受属性异常效果后会<color=#FFAF2C>学习</color>该属性：免疫重复触发该属性异常，且其他属性异常所需积蓄值<color=#FFAF2C>提高</color>，同时领悟该属性能力，并在后续战斗流程中施展此属性的技能。\n每种学习的属性能力会有不同的技能效果和应对手段，合理选择首领承受的<color=#FFAF2C>属性异常类型及顺序</color>，将是战胜它的关键！\n习得<color=#FFAF2C>3种不同属性能力</color>后，首领将解除全部异常属性免疫；此时再对其施加<color=#FFAF2C>任意属性异常效果</color>，首领将陷入<color=#FFAF2C>「过载状态」</color>并受到最大生命值的百分比伤害，清除所有伤害减免效果和属性异常积蓄值上限加成。\n在此之后，「过载状态」外每使首领陷入5次<color=#FFAF2C>任意属性异常效果</color>，均能再次触发其<color=#FFAF2C>「过载状态」</color>。",
-          "medal_id": 0,
+          "desc": "【特殊挑战】在单局战斗中使「异构·缄枢」陷入1次瘫痪状态\n\n【关卡介绍】\n选取<color=#FFAF2C>3种不同属性的代理人阵容</color>进行挑战能够有效应对首领机制。\n适合<IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>[异常]</color>特性的代理人挑战。\n战斗中，首领敌人<color=#FFAF2C>无法通过常规手段进入失衡状态</color>，且初始享有<color=#FFAF2C>高额伤害减免</color>。首领首次承受某个属性异常效果后会<color=#FFAF2C>学习</color>该属性：免疫重复触发该属性异常，其他属性异常所需积蓄值<color=#FFAF2C>显著提高</color>，同时在后续战斗流程中施展此属性能力。\n合理选择首领承受的<color=#FFAF2C>属性异常的顺序和时机</color>，将是战胜它的关键！\n习得<color=#FFAF2C>3种不同属性能力</color>后，首领将解除全部异常属性免疫；此时再对其施加<color=#FFAF2C>任意属性异常效果</color>，首领将陷入<color=#FFAF2C>「过载状态」</color>并受到最大生命值的百分比伤害，清除所有伤害减免效果和属性异常积蓄值上限加成。\n在此之后，「过载状态」外每使首领陷入5次<color=#FFAF2C>任意属性异常效果</color>，均能再次触发其<color=#FFAF2C>「过载状态」</color>。",
+          "medal_id": 20003,
           "config_id": 600530,
           "quest_id": 12770025,
           "zone_type": 201,
           "zone": {
             "7000178": {
-              "name": "异构·魔神黄金邦布",
+              "name": "异构·缄枢",
               "stage_num": 1,
               "monster_level": 70,
               "layer_buff": {
@@ -1522,21 +1462,9 @@
                   "title": "",
                   "desc": "柏妮思：异常精通大幅提升"
                 },
-                "8001015": {
-                  "title": "",
-                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
-                },
-                "8001016": {
-                  "title": "",
-                  "desc": "塞维里安：造成的伤害大幅提升"
-                },
                 "8001017": {
                   "title": "",
                   "desc": "普罗米娅：异常和异放伤害大幅提升"
-                },
-                "8001018": {
-                  "title": "",
-                  "desc": "卡芙卡：异常和紊乱伤害大幅提升"
                 },
                 "3017012": {
                   "title": "",
@@ -1564,8 +1492,8 @@
                         "wind": 0
                       },
                       "stats": {
-                        "hp": 43381661.87268,
-                        "attack": 4695.272727272728,
+                        "hp": 47399943.440699995,
+                        "attack": 3145.8327272727274,
                         "defence": 952.8000000000001,
                         "stun": 19006.8,
                         "attribute_infliction": 0.0
