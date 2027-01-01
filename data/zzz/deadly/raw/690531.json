@@ -962,10 +962,6 @@
             "69014406": {
               "title": "69014406_Title",
               "desc": "· 成功<color=#FFAF2C>造成[部位破坏]</color>时，可获得<color=#FFAF2C>1000操作得分</color>；每次成功应对<color=#FFAF2C><Term:2000003></Term></color>时，可获得<color=#FFAF2C>500操作得分</color>；<color=#FFAF2C>阻止敌人的[侵蚀壁垒]充能完成并造成部位破坏</color>时，可获得<color=#FFAF2C>1500操作得分</color>。<Term:2000003></Term>期间，通过<color=#FFAF2C><Term:2000006></Term></color>造成<color=#FFAF2C>[完美反制]</color>时，会获得该次<color=#FFAF2C>[控制技]</color>剩余的成功应对得分。最多获得5000操作得分。"
-            },
-            "69015204": {
-              "title": "",
-              "desc": ""
             }
           },
           "layer_room": {
@@ -1008,7 +1004,7 @@
           "selectable_buff": {
             "69015301": {
               "title": "尖峰",
-              "desc": "· 队伍内存在<color=#FFFFFF>[防护]</color>特性代理人时，全队防御力<color=#2BAD00>提升10%</color>，攻击命中敌人时无视其<color=#2BAD00>10%</color>的<color=#FF5521>火属性伤害抗性</color>，效果不可叠加。\n· <color=#FFFFFF>[锋御]</color>特性代理人触发暴击后，自身回复<color=#2BAD00>300点喧响值</color>，锐化伤害<color=#2BAD00>提升10%</color>，持续15秒，重复触发时刷新持续时间，喧响值回复效果15秒内最多触发一次。"
+              "desc": "· 队伍内存在<color=#FFFFFF>[防护]</color>特性代理人时，全队防御力<color=#2BAD00>提升15%</color>，攻击命中敌人时无视其<color=#2BAD00>10%</color>的<color=#FF5521>火属性伤害抗性</color>，效果不可叠加。\n· <color=#FFFFFF>[锋御]</color>特性代理人触发暴击后，自身回复<color=#2BAD00>300点喧响值</color>，锐化伤害<color=#2BAD00>提升15%</color>，持续15秒，重复触发时刷新持续时间，喧响值回复效果15秒内最多触发一次。"
             },
             "69015302": {
               "title": "电离",
@@ -1086,7 +1082,7 @@
           "selectable_buff": {
             "69015301": {
               "title": "尖峰",
-              "desc": "· 队伍内存在<color=#FFFFFF>[防护]</color>特性代理人时，全队防御力<color=#2BAD00>提升10%</color>，攻击命中敌人时无视其<color=#2BAD00>10%</color>的<color=#FF5521>火属性伤害抗性</color>，效果不可叠加。\n· <color=#FFFFFF>[锋御]</color>特性代理人触发暴击后，自身回复<color=#2BAD00>300点喧响值</color>，锐化伤害<color=#2BAD00>提升10%</color>，持续15秒，重复触发时刷新持续时间，喧响值回复效果15秒内最多触发一次。"
+              "desc": "· 队伍内存在<color=#FFFFFF>[防护]</color>特性代理人时，全队防御力<color=#2BAD00>提升15%</color>，攻击命中敌人时无视其<color=#2BAD00>10%</color>的<color=#FF5521>火属性伤害抗性</color>，效果不可叠加。\n· <color=#FFFFFF>[锋御]</color>特性代理人触发暴击后，自身回复<color=#2BAD00>300点喧响值</color>，锐化伤害<color=#2BAD00>提升15%</color>，持续15秒，重复触发时刷新持续时间，喧响值回复效果15秒内最多触发一次。"
             },
             "69015302": {
               "title": "电离",
@@ -1156,7 +1152,7 @@
           "selectable_buff": {
             "69015301": {
               "title": "尖峰",
-              "desc": "· 队伍内存在<color=#FFFFFF>[防护]</color>特性代理人时，全队防御力<color=#2BAD00>提升10%</color>，攻击命中敌人时无视其<color=#2BAD00>10%</color>的<color=#FF5521>火属性伤害抗性</color>，效果不可叠加。\n· <color=#FFFFFF>[锋御]</color>特性代理人触发暴击后，自身回复<color=#2BAD00>300点喧响值</color>，锐化伤害<color=#2BAD00>提升10%</color>，持续15秒，重复触发时刷新持续时间，喧响值回复效果15秒内最多触发一次。"
+              "desc": "· 队伍内存在<color=#FFFFFF>[防护]</color>特性代理人时，全队防御力<color=#2BAD00>提升15%</color>，攻击命中敌人时无视其<color=#2BAD00>10%</color>的<color=#FF5521>火属性伤害抗性</color>，效果不可叠加。\n· <color=#FFFFFF>[锋御]</color>特性代理人触发暴击后，自身回复<color=#2BAD00>300点喧响值</color>，锐化伤害<color=#2BAD00>提升15%</color>，持续15秒，重复触发时刷新持续时间，喧响值回复效果15秒内最多触发一次。"
             },
             "69015302": {
               "title": "电离",
@@ -1169,7 +1165,7 @@
           }
         },
         "69053103": {
-          "name": "僭越者",
+          "name": "以太异体·特里薇亚",
           "stage_num": 3,
           "monster_level": 70,
           "layer_buff": {
@@ -1192,7 +1188,7 @@
               "monster_list": {
                 "31734": {
                   "id": 40012,
-                  "name": "僭越者",
+                  "name": "以太异体·特里薇亚",
                   "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowVenger.png",
                   "element": {
                     "ice": -1,
@@ -1227,7 +1223,7 @@
           "selectable_buff": {
             "69015301": {
               "title": "尖峰",
-              "desc": "· 队伍内存在<color=#FFFFFF>[防护]</color>特性代理人时，全队防御力<color=#2BAD00>提升10%</color>，攻击命中敌人时无视其<color=#2BAD00>10%</color>的<color=#FF5521>火属性伤害抗性</color>，效果不可叠加。\n· <color=#FFFFFF>[锋御]</color>特性代理人触发暴击后，自身回复<color=#2BAD00>300点喧响值</color>，锐化伤害<color=#2BAD00>提升10%</color>，持续15秒，重复触发时刷新持续时间，喧响值回复效果15秒内最多触发一次。"
+              "desc": "· 队伍内存在<color=#FFFFFF>[防护]</color>特性代理人时，全队防御力<color=#2BAD00>提升15%</color>，攻击命中敌人时无视其<color=#2BAD00>10%</color>的<color=#FF5521>火属性伤害抗性</color>，效果不可叠加。\n· <color=#FFFFFF>[锋御]</color>特性代理人触发暴击后，自身回复<color=#2BAD00>300点喧响值</color>，锐化伤害<color=#2BAD00>提升15%</color>，持续15秒，重复触发时刷新持续时间，喧响值回复效果15秒内最多触发一次。"
             },
             "69015302": {
               "title": "电离",
@@ -1241,7 +1237,5 @@
         }
       }
     }
-  ],
-  "begin_time": "2026-10-21 04:00:00",
-  "end_time": "2026-12-18 03:59:59"
+  ]
 }

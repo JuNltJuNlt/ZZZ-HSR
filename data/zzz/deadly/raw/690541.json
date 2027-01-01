@@ -957,11 +957,11 @@
           "layer_buff": {
             "69015405": {
               "title": "",
-              "desc": "· 首领处于泄露奇点空间内时，获得<color=#FFFFFF>[幻化]</color>效果，抗打断等级提升，代理人对首领造成的暴击伤害提升<color=#FFAF2C>90%</color>。首领进入失衡状态时，将退出泄露奇点空间，并移除<color=#FFFFFF>[幻化]</color>效果。\n· 代理人成功对首领触发<Term:2000004></Term>时，或首领进入失衡状态时，首领获得1层<color=#FFFFFF>[影锋]</color>，最多叠加2层。\n· <color=#FFFFFF>[影锋]</color>仅在首领失衡期间生效。每层<color=#FFFFFF>[影锋]</color>使代理人对首领造成的最终伤害提升<color=#FFAF2C>10%</color>，造成的锐化伤害提升<color=#FFAF2C>15%</color>。首领失衡结束时，移除全部<color=#FFFFFF>[影锋]</color>，并重新进入泄露奇点空间。"
+              "desc": "· 首领处于泄露奇点位面内时，获得<color=#FFFFFF>[幻化]</color>效果，抗打断等级提升，代理人对首领造成的暴击伤害提升<color=#FFAF2C>90%</color>。首领进入失衡状态时，将退出泄露奇点位面，并移除<color=#FFFFFF>[幻化]</color>效果。\n· 代理人成功对首领触发<Term:2000004></Term>时，或首领进入失衡状态时，首领获得1层<color=#FFFFFF>[影锋]</color>，最多叠加2层。\n· <color=#FFFFFF>[影锋]</color>仅在首领失衡期间生效。每层<color=#FFFFFF>[影锋]</color>使代理人攻击命中首领时造成的最终伤害提升<color=#FFAF2C>10%</color>，造成的锐化伤害提升<color=#FFAF2C>15%</color>。首领失衡结束时，移除全部<color=#FFFFFF>[影锋]</color>，并重新进入泄露奇点位面。"
             },
             "69015406": {
               "title": "",
-              "desc": "· 每次成功触发<Term:2000004></Term>应对敌人攻击，可额外获得<color=#FFAF2C>1000操作得分</color>；\n· 敌人展开空间屏障后，每次成功踩踏金色的曜界并触发招架支援，可额外获得<color=#FFAF2C>1500操作得分</color>；最多获得5000操作得分。"
+              "desc": "· 每次成功触发<Term:2000004></Term>应对首领攻击，可额外获得<color=#FFAF2C>1000操作得分</color>；\n· 首领展开空间屏障后，每次成功踩踏金色的曜界并触发[招架支援]，可额外获得<color=#FFAF2C>1500操作得分</color>；最多获得5000操作得分。"
             },
             "69015404": {
               "title": "",
@@ -985,7 +985,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 33633921.6,
+                    "hp": 34755052.32,
                     "attack": 3286.6909090909094,
                     "defence": 952.8000000000001,
                     "stun": 20430.9,
@@ -1015,7 +1015,7 @@
             },
             "69015403": {
               "title": "骇网",
-              "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性伤害</color><color=#2BAD00>提升25%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
+              "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性伤害</color><color=#2BAD00>提升25%</color>，<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
             }
           }
         }
@@ -1034,9 +1034,9 @@
               "title": "",
               "desc": "· 适合<IconMap:Icon_AvatarClass_Attack><color=#FFAF2C>[强攻]</color>特性的代理人挑战。"
             },
-            "69011902": {
+            "69011905": {
               "title": "",
-              "desc": "· 代理人发动招架支援命中亵渎者时，全队获得1层<color=#FFFFFF>[裁夺]</color>；代理人将在空中发动攻击的亵渎者击落时，全队获得3层<color=#FFFFFF>[裁夺]</color>。[裁夺]最多叠加4层，持续40秒，重复触发时刷新持续时间。\n· 每拥有1层<color=#FFFFFF>[裁夺]</color>，代理人的暴击伤害<color=#2BAD00>提升7%</color>，物理伤害<color=#2BAD00>提升7%</color>，电属性伤害<color=#2BAD00>提升7%</color>。\n· 亵渎者受到的属性异常伤害降低25%。"
+              "desc": "· 代理人发动[招架支援]命中「亵渎者」时，全队获得1层<color=#FFFFFF>[裁夺]</color>；代理人将在空中发动攻击的「亵渎者」击落时，全队获得3层<color=#FFFFFF>[裁夺]</color>；代理人开启或延长[以太帷幕]时，全队获得1层<color=#FFFFFF>[裁夺]</color>。<color=#FFFFFF>[裁夺]</color>最多叠加4层，持续40秒，重复触发时刷新持续时间。\n· 每拥有1层<color=#FFFFFF>[裁夺]</color>，代理人的暴击伤害<color=#2BAD00>提升7%</color>，物理伤害<color=#2BAD00>提升7%</color>，电属性伤害<color=#2BAD00>提升7%</color>。\n· 「亵渎者」受到的属性异常伤害降低25%。"
             },
             "69011903": {
               "title": "",
@@ -1064,7 +1064,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 21849998.67,
+                    "hp": 23468517.09,
                     "attack": 2967.1515151515155,
                     "defence": 952.8000000000001,
                     "stun": 19977.350000000002,
@@ -1097,7 +1097,7 @@
             },
             "69015403": {
               "title": "骇网",
-              "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性伤害</color><color=#2BAD00>提升25%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
+              "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性伤害</color><color=#2BAD00>提升25%</color>，<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
             }
           }
         },
@@ -1169,7 +1169,7 @@
             },
             "69015403": {
               "title": "骇网",
-              "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性伤害</color><color=#2BAD00>提升25%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
+              "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性伤害</color><color=#2BAD00>提升25%</color>，<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
             }
           }
         },
@@ -1208,7 +1208,7 @@
                     "wind": 0
                   },
                   "stats": {
-                    "hp": 27075544.919999998,
+                    "hp": 25947397.215,
                     "attack": 3286.6909090909094,
                     "defence": 952.8000000000001,
                     "stun": 23276.75,
@@ -1236,7 +1236,7 @@
             },
             "69015403": {
               "title": "骇网",
-              "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性伤害</color><color=#2BAD00>提升25%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
+              "desc": "· <color=#FFFFFF>[异常]</color>特性的代理人的<color=#2EB6FF>电属性伤害</color><color=#2BAD00>提升25%</color>，<color=#2EB6FF>电属性异常积蓄效率</color><color=#2BAD00>提升15%</color>，造成的<color=#FFFFFF>[紊乱]</color>伤害<color=#2BAD00>提升35%</color>。\n· 代理人使敌人进入<color=#FFFFFF>属性异常</color>状态后，全队造成的属性异常伤害<color=#2BAD00>提升25%</color>，持续15秒，重复触发时刷新持续时间。"
             }
           }
         }

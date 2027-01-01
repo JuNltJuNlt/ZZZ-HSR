@@ -1988,8 +1988,8 @@
             "type": "S",
             "category": 5,
             "stun": 4312,
-            "weakness": ["电","风"],
-            "resistance": []
+            "weakness": ["电","物理","风"],
+            "resistance": ["火"]
         }
     ]
 }

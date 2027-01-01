@@ -3,7 +3,7 @@
   "name": "拟境湮灭战",
   "version": "3.5.0",
   "banner": "Data/UI/HardCoreBoss/Banner_S3.png",
-  "start_time": "2026-12-18 06:00:00",
+  "start_time": "2027-01-13 06:00:00",
   "end_time": "2027-05-19 05:59:59",
   "unlock_condition": "30070055&1040141061|30070055&1040141195",
   "reward_group": [],
@@ -952,7 +952,7 @@
   "boss": {
     "100008": {
       "id": 100008,
-      "name": "异构·变节者",
+      "name": "异构·「变节者」",
       "icon": null,
       "image": "UI/Sprite/A1DynamicLoad/HardCoreBossBattle/UnPacker/HardCore_Monster_Isolde.png",
       "monster_path": "HardCore/HardCore_Monster_Isolde",
@@ -969,14 +969,14 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "【应对方式】\n连续「闪避反击」快速削减秽弹，并打断其换弹；在其失衡值满后的秽盾状态中全力输出。\n\n【特殊挑战】\n首次进入战斗后35秒内清空异构·「变节者」的秽弹。\n\n【关卡介绍】\n战斗中，异构·「变节者」拥有秽弹期间无法积累失衡值；代理人以<color=#FFAF2C>「闪避反击」</color>应对手枪攻击可减少其秽弹，并叠加秽盾期间的易伤效果；代理人可用闪避次数增加一次。首领在换弹期间获得护盾：快速换弹可被任意攻击打断；慢速换弹仅可被<color=#FFAF2C>「特殊技」</color>、<color=#FFAF2C>「终结技」</color>或<color=#FFAF2C>「支援突击」</color>打断。首领失衡值满后直接进入秽盾状态并获得额外易伤，期间受到<color=#FFAF2C>「闪避反击」</color>或<color=#FFAF2C>「支援突击」</color>时，可叠加提升<color=#FFAF2C>「秽盾净除」</color>伤害。",
+          "desc": "【应对方式】\n连续[闪避反击]快速削减<color=#FFAF2C>秽弹</color>，并使用对应攻击<color=#FFAF2C>打断其快速换弹或慢速换弹</color>；在其失衡值满后的<color=#FFAF2C>秽盾状态</color>中全力输出。\n\n【特殊挑战】\n首次进入战斗后35秒内清空首领的秽弹。\n\n【关卡介绍】\n战斗中，首领拥有<color=#FFAF2C>秽弹</color>期间无法积累失衡值；代理人以[闪避反击]应对手枪攻击可减少其秽弹，并叠加秽盾期间的易伤效果；代理人可用闪避次数增加一次。首领在换弹期间获得护盾：<color=#FFAF2C>快速换弹</color>可被任意攻击打断；<color=#FFAF2C>慢速换弹</color>仅可被[特殊技]、[强化特殊技]、[终结技]或[支援突击]打断。首领失衡值满后<color=#FFAF2C>直接进入秽盾状态</color>并获得额外易伤，期间受到[闪避反击]或[支援突击]时，可叠加提升<color=#FFAF2C>[秽盾净除]</color>伤害。",
           "medal_id": 0,
           "config_id": 600527,
           "quest_id": 12770022,
           "zone_type": 201,
           "zone": {
             "7000175": {
-              "name": "异构·变节者",
+              "name": "异构·「变节者」",
               "stage_num": 1,
               "monster_level": 70,
               "layer_buff": {
@@ -986,7 +986,11 @@
                 },
                 "8001014": {
                   "title": "",
-                  "desc": "柏妮思：异常精通大幅提升"
+                  "desc": "柏妮思：异常精通大幅提升，异常掌控提升"
+                },
+                "8001015": {
+                  "title": "",
+                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
                 },
                 "8001017": {
                   "title": "",
@@ -1055,14 +1059,14 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "【应对方式】\n连续<color=#FFAF2C>「闪避反击」</color>快速削减秽弹，并打断其换弹；在其失衡值满后的秽盾状态中全力输出。\n\n【特殊挑战】\n首次进入战斗后35秒内清空异构·「变节者」的秽弹\n\n【关卡介绍】\n战斗中，异构·「变节者」拥有秽弹期间无法积累失衡值；代理人以<color=#FFAF2C>「闪避反击」</color>应对手枪攻击可减少其秽弹，并叠加秽盾期间的易伤效果；代理人可用闪避次数增加一次。首领在换弹期间获得护盾：快速换弹可被任意攻击打断；慢速换弹仅可被<color=#FFAF2C>「特殊技」</color>、<color=#FFAF2C>「终结技」</color>或<color=#FFAF2C>「支援突击」</color>打断。首领失衡值满后直接进入秽盾状态并获得额外易伤，期间受到<color=#FFAF2C>「闪避反击」</color>或<color=#FFAF2C>「支援突击」</color>时，可叠加提升<color=#FFAF2C>「秽盾净除」</color>伤害。",
+          "desc": "【应对方式】\n连续[闪避反击]快速削减<color=#FFAF2C>秽弹</color>，并使用对应攻击<color=#FFAF2C>打断其快速换弹或慢速换弹</color>；在其失衡值满后的<color=#FFAF2C>秽盾状态</color>中全力输出。\n\n【特殊挑战】\n首次进入战斗后35秒内清空首领的秽弹。\n\n【关卡介绍】\n战斗中，首领拥有<color=#FFAF2C>秽弹</color>期间无法积累失衡值；代理人以[闪避反击]应对手枪攻击可减少其秽弹，并叠加秽盾期间的易伤效果；代理人可用闪避次数增加一次。首领在换弹期间获得护盾：<color=#FFAF2C>快速换弹</color>可被任意攻击打断；<color=#FFAF2C>慢速换弹</color>仅可被[特殊技]、[强化特殊技]、[终结技]或[支援突击]打断。首领失衡值满后<color=#FFAF2C>直接进入秽盾状态</color>并获得额外易伤，期间受到[闪避反击]或[支援突击]时，可叠加提升<color=#FFAF2C>[秽盾净除]</color>伤害。",
           "medal_id": 20002,
           "config_id": 600528,
           "quest_id": 12770023,
           "zone_type": 201,
           "zone": {
             "7000176": {
-              "name": "异构·变节者",
+              "name": "异构·「变节者」",
               "stage_num": 1,
               "monster_level": 70,
               "layer_buff": {
@@ -1072,7 +1076,11 @@
                 },
                 "8001014": {
                   "title": "",
-                  "desc": "柏妮思：异常精通大幅提升"
+                  "desc": "柏妮思：异常精通大幅提升，异常掌控提升"
+                },
+                "8001015": {
+                  "title": "",
+                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
                 },
                 "8001017": {
                   "title": "",
@@ -1163,7 +1171,7 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "【应对方式】\n·在<color=#FFAF2C>常态位面</color>触发<color=#FFAF2C>「极限闪避」</color>或<color=#FFAF2C>「招架支援」</color>叠加<color=#FFAF2C>「破军」</color>层数；\n·使用特殊技能进入<color=#FFAF2C>泄露奇点位面</color>，触发<color=#FFAF2C>「招架支援」</color>消耗「破军」快速破盾；\n·破盾后切回<color=#FFAF2C>常态位面</color>打失衡爆发。\n\n【特殊挑战】\n在战斗中消耗「破军」击杀1个「替身」\n\n【关卡介绍】\n战斗中，首领始终位于<color=#FFAF2C>常态位面</color>，且最多召唤3轮「替身」，「替身」始终位于<color=#FFAF2C>泄露奇点位面</color>，代理人与目标敌人处于同一位面时，目标敌人为「实体」状态；处于不同位面时，目标敌人为「虚影」状态。\n·首领为「实体」时，拥有无法通过常规手段削减的<color=#FFAF2C>护盾</color>。护盾存在期间，首领获得20%伤害减免，且无法积累失衡值；\n·首领为「虚影」时，<color=#FFAF2C>攻击首领</color>或对其触发<color=#FFAF2C>「招架支援」</color>，均可削减该护盾值。护盾被击破时，触发「活性转化」，削减首领10%的生命值，且失衡值立即达到上限；失衡结束后会重新获得护盾；\n·「替身」为「实体」时，免疫代理人的攻击，但可以通过触发<color=#FFAF2C>「招架支援」</color>消耗「破军」来对其造成伤害，且「替身」死亡后，立即削减首领<color=#FFAF2C>50%</color>的护盾值；\n·「替身」为「虚影」时，不会受到伤害。\n \n战斗中，成功触发<color=#FFAF2C>「极限闪避」</color>，或者在常态位面触发<color=#FFAF2C>「招架支援」</color>，可为全队积累1层<color=#FFAF2C>「破军」</color>，<color=#FFAF2C>「连携招架」</color>可积累2层<color=#FFAF2C>「破军」</color>，最多叠加<color=#FFAF2C>12层</color>；\n当<color=#FFAF2C>「破军」</color>叠加<color=#FFAF2C>3层</color>及以上时，特殊技能按钮激活，点击后代理人会进入<color=#FFAF2C>泄露奇点位面</color>；\n在泄露奇点位面，每对首领触发一次<color=#FFAF2C>「招架支援」</color>，即可消耗1层「破军」，使首领发生部位破坏，<color=#FFAF2C>大幅削减其护盾值</color>；每对「替身」触发一次<color=#FFAF2C>「招架支援」</color>，可消耗1层「破军」，使「替身」发生部位破坏，对其造成<color=#FFAF2C>大量伤害</color>；<color=#FFAF2C>「连携招架」</color>效率翻倍；\n代理人最多可在泄露奇点位面停留<color=#FFAF2C>15秒</color>，达到时限或提前再次点击特殊技能按钮，将返回<color=#FFAF2C>常态位面</color>。返回常态位面后，会重置<color=#FFAF2C>「破军」</color>层数。\n\n若击杀「替身」，则首领下次失衡状态期间，受到的暴击伤害提升<color=#FFAF2C>30%</color>。",
+          "desc": "【应对方式】\n·在常态位面触发[极限闪避]或[招架支援]叠加<color=#FFAF2C>[破军]</color>；\n·使用特殊技能进入<color=#FFAF2C>泄露奇点位面</color>，触发[招架支援]消耗[破军]<color=#FFAF2C>快速破盾</color>；\n·破盾后切回<color=#FFAF2C>常态位面</color>打失衡爆发。\n\n【特殊挑战】\n在战斗中消耗[破军]击杀1个[替身]。\n\n【关卡介绍】\n战斗中，可使用特殊技能进行常态位面和泄露奇点位面的切换。\n\n<color=#FFAF2C>常态位面</color>下，首领为[实体]，拥有无法通过常规手段削减的<color=#FFAF2C>护盾</color>，护盾存在期间，首领获得20%伤害减免，且无法积累失衡值；首领召唤的[替身]为[虚影]，且不会受到伤害。期间成功触发[极限闪避]或[招架支援]，可积累1层<color=#FFAF2C>[破军]</color>，最多叠加<color=#FFAF2C>12层</color>；当[破军]叠加至<color=#FFAF2C>3层</color>及以上时，特殊技能按钮激活，可点击进入<color=#FFAF2C>泄露奇点位面</color>。\n\n泄露奇点位面下，首领为[虚影]，不会受到伤害，但可削减护盾，[招架支援]会消耗[破军]并对首领造成部位破坏，<color=#FFAF2C>大幅削减护盾值</color>；[替身]为[实体]，免疫代理人的攻击，但可发动[招架支援]消耗[破军]对其造成部位破坏，造成<color=#FFAF2C>大量伤害</color>；[替身]死亡后，立即削减首领<color=#FFAF2C>50%</color>的护盾值，且首领下次失衡状态期间受到的暴击伤害提升<color=#FFAF2C>30%</color>。首领护盾被击破时，触发<color=#FFAF2C>[活性转化]</color>，削减首领10%的生命值，且失衡值立即达到上限，失衡结束后首领会重新获得护盾。泄露奇点位面最多停留<color=#FFAF2C>15秒</color>，达到时限或再次点击特殊技能按钮，将返回常态位面，并重置[破军]层数。",
           "medal_id": 0,
           "config_id": 600525,
           "quest_id": 12770020,
@@ -1180,7 +1188,11 @@
                 },
                 "8001014": {
                   "title": "",
-                  "desc": "柏妮思：异常精通大幅提升"
+                  "desc": "柏妮思：异常精通大幅提升，异常掌控提升"
+                },
+                "8001015": {
+                  "title": "",
+                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
                 },
                 "8001017": {
                   "title": "",
@@ -1249,7 +1261,7 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "【应对方式】\n·在<color=#FFAF2C>常态位面</color>触发<color=#FFAF2C>「极限闪避」</color>或<color=#FFAF2C>「招架支援」</color>叠加<color=#FFAF2C>「破军」</color>层数；\n·使用特殊技能进入<color=#FFAF2C>泄露奇点位面</color>，触发<color=#FFAF2C>「招架支援」</color>消耗「破军」快速破盾；\n·破盾后切回<color=#FFAF2C>常态位面</color>打失衡爆发。\n\n【特殊挑战】\n在战斗中消耗「破军」击杀1个「替身」\n\n【关卡介绍】\n战斗中，首领始终位于<color=#FFAF2C>常态位面</color>，且最多召唤3轮「替身」，「替身」始终位于<color=#FFAF2C>泄露奇点位面</color>，代理人与目标敌人处于同一位面时，目标敌人为「实体」状态；处于不同位面时，目标敌人为「虚影」状态。\n·首领为「实体」时，拥有无法通过常规手段削减的<color=#FFAF2C>护盾</color>。护盾存在期间，首领获得20%伤害减免，且无法积累失衡值；\n·首领为「虚影」时，<color=#FFAF2C>攻击首领</color>或对其触发<color=#FFAF2C>「招架支援」</color>，均可削减该护盾值。护盾被击破时，触发「活性转化」，削减首领10%的生命值，且失衡值立即达到上限；失衡结束后会重新获得护盾；\n·「替身」为「实体」时，免疫代理人的攻击，但可以通过触发<color=#FFAF2C>「招架支援」</color>消耗「破军」来对其造成伤害，且「替身」死亡后，立即削减首领<color=#FFAF2C>50%</color>的护盾值；\n·「替身」为「虚影」时，不会受到伤害。\n \n战斗中，成功触发<color=#FFAF2C>「极限闪避」</color>，或者在常态位面触发<color=#FFAF2C>「招架支援」</color>，可为全队积累1层<color=#FFAF2C>「破军」</color>，<color=#FFAF2C>「连携招架」</color>可积累2层<color=#FFAF2C>「破军」</color>，最多叠加<color=#FFAF2C>12层</color>；\n当<color=#FFAF2C>「破军」</color>叠加<color=#FFAF2C>3层</color>及以上时，特殊技能按钮激活，点击后代理人会进入<color=#FFAF2C>泄露奇点位面</color>；\n在泄露奇点位面，每对首领触发一次<color=#FFAF2C>「招架支援」</color>，即可消耗1层「破军」，使首领发生部位破坏，<color=#FFAF2C>大幅削减其护盾值</color>；每对「替身」触发一次<color=#FFAF2C>「招架支援」</color>，可消耗1层「破军」，使「替身」发生部位破坏，对其造成<color=#FFAF2C>大量伤害</color>；<color=#FFAF2C>「连携招架」</color>效率翻倍；\n代理人最多可在泄露奇点位面停留<color=#FFAF2C>15秒</color>，达到时限或提前再次点击特殊技能按钮，将返回<color=#FFAF2C>常态位面</color>。返回常态位面后，会重置<color=#FFAF2C>「破军」</color>层数。\n\n若击杀「替身」，则首领下次失衡状态期间，受到的暴击伤害提升<color=#FFAF2C>30%</color>。",
+          "desc": "【应对方式】\n·在常态位面触发[极限闪避]或[招架支援]叠加<color=#FFAF2C>[破军]</color>；\n·使用特殊技能进入<color=#FFAF2C>泄露奇点位面</color>，触发[招架支援]消耗[破军]<color=#FFAF2C>快速破盾</color>；\n·破盾后切回<color=#FFAF2C>常态位面</color>打失衡爆发。\n\n【特殊挑战】\n在战斗中消耗[破军]击杀1个[替身]。\n\n【关卡介绍】\n战斗中，可使用特殊技能进行常态位面和泄露奇点位面的切换。\n\n<color=#FFAF2C>常态位面</color>下，首领为[实体]，拥有无法通过常规手段削减的<color=#FFAF2C>护盾</color>，护盾存在期间，首领获得20%伤害减免，且无法积累失衡值；首领召唤的[替身]为[虚影]，且不会受到伤害。期间成功触发[极限闪避]或[招架支援]，可积累1层<color=#FFAF2C>[破军]</color>，最多叠加<color=#FFAF2C>12层</color>；当[破军]叠加至<color=#FFAF2C>3层</color>及以上时，特殊技能按钮激活，可点击进入<color=#FFAF2C>泄露奇点位面</color>。\n\n泄露奇点位面下，首领为[虚影]，不会受到伤害，但可削减护盾，[招架支援]会消耗[破军]并对首领造成部位破坏，<color=#FFAF2C>大幅削减护盾值</color>；[替身]为[实体]，免疫代理人的攻击，但可发动[招架支援]消耗[破军]对其造成部位破坏，造成<color=#FFAF2C>大量伤害</color>；[替身]死亡后，立即削减首领<color=#FFAF2C>50%</color>的护盾值，且首领下次失衡状态期间受到的暴击伤害提升<color=#FFAF2C>30%</color>。首领护盾被击破时，触发<color=#FFAF2C>[活性转化]</color>，削减首领10%的生命值，且失衡值立即达到上限，失衡结束后首领会重新获得护盾。泄露奇点位面最多停留<color=#FFAF2C>15秒</color>，达到时限或再次点击特殊技能按钮，将返回常态位面，并重置[破军]层数。",
           "medal_id": 20001,
           "config_id": 600526,
           "quest_id": 12770021,
@@ -1266,7 +1278,11 @@
                 },
                 "8001014": {
                   "title": "",
-                  "desc": "柏妮思：异常精通大幅提升"
+                  "desc": "柏妮思：异常精通大幅提升，异常掌控提升"
+                },
+                "8001015": {
+                  "title": "",
+                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
                 },
                 "8001017": {
                   "title": "",
@@ -1357,7 +1373,7 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "【特殊挑战】在单局战斗中使「异构·缄枢」陷入1次瘫痪状态\n\n【关卡介绍】\n选取<color=#FFAF2C>3种不同属性的代理人阵容</color>进行挑战能够有效应对首领机制。\n适合<IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>[异常]</color>特性的代理人挑战。\n战斗中，首领敌人<color=#FFAF2C>无法通过常规手段进入失衡状态</color>，且初始享有<color=#FFAF2C>高额伤害减免</color>。首领首次承受某个属性异常效果后会<color=#FFAF2C>学习</color>该属性：免疫重复触发该属性异常，其他属性异常所需积蓄值<color=#FFAF2C>显著提高</color>，同时在后续战斗流程中施展此属性能力。\n合理选择首领承受的<color=#FFAF2C>属性异常的顺序和时机</color>，将是战胜它的关键！\n习得<color=#FFAF2C>3种不同属性能力</color>后，首领将解除全部异常属性免疫；此时再对其施加<color=#FFAF2C>任意属性异常效果</color>，首领将陷入<color=#FFAF2C>「过载状态」</color>并受到最大生命值的百分比伤害，清除所有伤害减免效果和属性异常积蓄值上限加成。\n在此之后，「过载状态」外每使首领陷入5次<color=#FFAF2C>任意属性异常效果</color>，均能再次触发其<color=#FFAF2C>「过载状态」</color>。",
+          "desc": "【应对方式】\n适合<IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>[异常]</color>特性的代理人挑战，使首领陷入<color=#FFAF2C>3种不同属性</color>的异常状态暴露破绽，随后尽可能快地触发属性异常进行输出。\n\n【特殊挑战】\n在单局战斗中使首领陷入1次[过载状态]。\n\n【关卡介绍】\n战斗中，首领首次承受某个属性异常效果后将学习该属性能力，发动对应属性的特殊招式，同时<color=#FFAF2C>免疫相同属性异常</color>并使其他属性异常积蓄值上限<color=#FFAF2C>显著提高</color>。\n习得3种不同属性能力后，首领将<color=#FFAF2C>解除全部异常属性免疫</color>；此时再对其施加任意属性异常效果，首领将陷入<color=#FFAF2C>[过载状态]</color>并受到最大生命值的百分比伤害。\n此后，在首领非[过载状态]时，每触发<color=#FFAF2C>5次任意属性异常效果</color>，即可再次触发其[过载状态]。",
           "medal_id": 0,
           "config_id": 600529,
           "quest_id": 12770024,
@@ -1374,7 +1390,11 @@
                 },
                 "8001014": {
                   "title": "",
-                  "desc": "柏妮思：异常精通大幅提升"
+                  "desc": "柏妮思：异常精通大幅提升，异常掌控提升"
+                },
+                "8001015": {
+                  "title": "",
+                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
                 },
                 "8001017": {
                   "title": "",
@@ -1387,7 +1407,7 @@
                   "monster_list": {
                     "31367": {
                       "id": 30062,
-                      "name": "异构·魔神邦布",
+                      "name": "异构·缄枢",
                       "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_BlackMazingerGoldenBomb.png",
                       "element": {
                         "ice": 0,
@@ -1443,7 +1463,7 @@
           "battle_id": 0,
           "time_limit": 0,
           "avatar_level": 0,
-          "desc": "【特殊挑战】在单局战斗中使「异构·缄枢」陷入1次瘫痪状态\n\n【关卡介绍】\n选取<color=#FFAF2C>3种不同属性的代理人阵容</color>进行挑战能够有效应对首领机制。\n适合<IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>[异常]</color>特性的代理人挑战。\n战斗中，首领敌人<color=#FFAF2C>无法通过常规手段进入失衡状态</color>，且初始享有<color=#FFAF2C>高额伤害减免</color>。首领首次承受某个属性异常效果后会<color=#FFAF2C>学习</color>该属性：免疫重复触发该属性异常，其他属性异常所需积蓄值<color=#FFAF2C>显著提高</color>，同时在后续战斗流程中施展此属性能力。\n合理选择首领承受的<color=#FFAF2C>属性异常的顺序和时机</color>，将是战胜它的关键！\n习得<color=#FFAF2C>3种不同属性能力</color>后，首领将解除全部异常属性免疫；此时再对其施加<color=#FFAF2C>任意属性异常效果</color>，首领将陷入<color=#FFAF2C>「过载状态」</color>并受到最大生命值的百分比伤害，清除所有伤害减免效果和属性异常积蓄值上限加成。\n在此之后，「过载状态」外每使首领陷入5次<color=#FFAF2C>任意属性异常效果</color>，均能再次触发其<color=#FFAF2C>「过载状态」</color>。",
+          "desc": "【应对方式】\n适合<IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>[异常]</color>特性的代理人挑战，使首领陷入<color=#FFAF2C>3种不同属性</color>的异常状态暴露破绽，随后尽可能快地触发属性异常进行输出。\n\n【特殊挑战】\n在单局战斗中使首领陷入1次[过载状态]。\n\n【关卡介绍】\n战斗中，首领首次承受某个属性异常效果后将学习该属性能力，发动对应属性的特殊招式，同时<color=#FFAF2C>免疫相同属性异常</color>并使其他属性异常积蓄值上限<color=#FFAF2C>显著提高</color>。\n习得3种不同属性能力后，首领将<color=#FFAF2C>解除全部异常属性免疫</color>；此时再对其施加任意属性异常效果，首领将陷入<color=#FFAF2C>[过载状态]</color>并受到最大生命值的百分比伤害。\n此后，在首领非[过载状态]时，每触发<color=#FFAF2C>5次任意属性异常效果</color>，即可再次触发其[过载状态]。",
           "medal_id": 20003,
           "config_id": 600530,
           "quest_id": 12770025,
@@ -1460,7 +1480,11 @@
                 },
                 "8001014": {
                   "title": "",
-                  "desc": "柏妮思：异常精通大幅提升"
+                  "desc": "柏妮思：异常精通大幅提升，异常掌控提升"
+                },
+                "8001015": {
+                  "title": "",
+                  "desc": "佩洛伊斯：造成的伤害无视敌人的部分抗性"
                 },
                 "8001017": {
                   "title": "",
@@ -1481,7 +1505,7 @@
                   "monster_list": {
                     "31367": {
                       "id": 30062,
-                      "name": "异构·魔神邦布",
+                      "name": "异构·缄枢",
                       "image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_BlackMazingerGoldenBomb.png",
                       "element": {
                         "ice": 0,
