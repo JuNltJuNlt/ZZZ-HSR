@@ -64,24 +64,34 @@ const setSchedule = (index) => {
     render();
 };
 
-const isLowDef = (defense) => {
-    return Math.abs(defense - 476) <= 2;
+// ---- 归一化常量 ----
+// U = 794 / (794 + 476) ≈ 0.4545454545...
+const NORMALIZE_U = 794 / (794 + 476);
+const NORMALIZE_BASE_DEF = 794;
+const NORMALIZED_DEF_DISPLAY = 953; // 归一后统一显示的防御（952.8 取整）
+
+// 怪物实际防御系数 C = 794 / (794 + def)
+const getDefenseCoefficient = (defense) => {
+    return NORMALIZE_BASE_DEF / (NORMALIZE_BASE_DEF + (defense || 0));
 };
 
+// 相对值 R = C / U
+const getRelativeFactor = (defense) => {
+    return getDefenseCoefficient(defense) / NORMALIZE_U;
+};
+
+// 归一后血量 = 原血量 / R（对所有防御值生效）
 const getAdjustedHp = (monster) => {
-    if (!normalizeMode) return monster.hp || 0;
-    if (isLowDef(monster.defense || 0)) {
-        return (monster.hp || 0) / 1.375;
-    }
-    return monster.hp || 0;
+    const rawHp = monster.hp || 0;
+    if (!normalizeMode) return rawHp;
+    const relative = getRelativeFactor(monster.defense || 0);
+    return rawHp / relative;
 };
 
+// 归一后防御：所有怪物统一显示 953
 const getAdjustedDef = (monster) => {
     if (!normalizeMode) return monster.defense || 0;
-    if (isLowDef(monster.defense || 0)) {
-        return 952.8;
-    }
-    return monster.defense || 0;
+    return NORMALIZED_DEF_DISPLAY;
 };
 
 const getChartTitle = (baseTitle) => {
@@ -111,6 +121,7 @@ const getBaseHp = (monsterName) => {
     return entry ? entry.base_hp : 0;
 };
 
+// 血量百分比：始终按原始（未归一）血量计算
 const getHpPercent = (monster, multiplier) => {
     const baseHp = getBaseHp(monster.name);
     if (!baseHp) return null;
@@ -340,6 +351,7 @@ const renderMonsterCard = (monster, stageLevel, multiplier = 8.74) => {
     const hp = Math.round(getAdjustedHp(monster) * (monster.hp_ratio_sum ?? 1) * multiplier);
     const def = Math.round(getAdjustedDef(monster));
     const stun = Math.round(monster.stun || 0);
+    const defColor = normalizeMode ? "#4CAF50" : "#2545ba";
     const img = image(imagePath, "monicon hasimg", monster.name);
     img.style.height = "180px";
     img.style.width = "auto";
@@ -356,7 +368,7 @@ const renderMonsterCard = (monster, stageLevel, multiplier = 8.74) => {
                 create("br"),
                 create("span", { className: "monname_2", html: `<b><color style="color:#cc0000;">${hp}</color></b>` }),
                 create("br"),
-                create("span", { className: "monname_2", html: `<b><color style="color:#2545ba;">${def}</color></b>` }),
+                create("span", { className: "monname_2", html: `<b><color style="color:${defColor};">${def}</color></b>` }),
             ]}),
         ],
     });
@@ -885,7 +897,7 @@ const renderCharts = () => {
         finalChartContainer.style.padding = "";
     }
 
-    // 仅在从“不可见”变为“可见”时销毁旧实例
+    // 仅在从"不可见"变为"可见"时销毁旧实例
     if (!wasVisible) {
         disposeFinalChart();
     }
@@ -1042,6 +1054,7 @@ const renderAppearanceCard = (monsterName, records) => {
     const totalCount = records.reduce((sum, r) => sum + r.count, 0);
     const def = records[records.length - 1]?.defense ?? info.defense ?? 476;
     const abnormalValue = Math.round((info.stun || 0) * 1.1);
+    const defColor = normalizeMode ? "#4CAF50" : "#2545ba";
 
     const img = image(imagePath, "monicon hasimg", monsterName);
     img.style.height = "180px";
@@ -1067,7 +1080,7 @@ const renderAppearanceCard = (monsterName, records) => {
                 create("br"),
                 create("span", { className: "monname_2", html: `<b><color style="color:#cc0000;">${firstHp} → ${lastHp}</color></b>` }),
                 create("br"),
-                create("span", { className: "monname_2", html: `<b><color style="color:#2545ba;">${def}</color></b>` }),
+                create("span", { className: "monname_2", html: `<b><color style="color:${defColor};">${def}</color></b>` }),
                 create("br"),
                 create("span", { className: "monname_2", html: `<b><color style="color:#4CAF50;">登场 ${totalCount} 次</color></b>` }),
             ]}),
