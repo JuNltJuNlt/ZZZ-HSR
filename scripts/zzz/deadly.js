@@ -70,6 +70,9 @@ const NORMALIZE_BASE_DEF = 952.8;
 const NORMALIZE_U = 794 / (794 + NORMALIZE_BASE_DEF);
 const NORMALIZED_DEF_DISPLAY = 953; // 归一后统一显示的防御（952.8 取整）
 
+// 原防御是否在基准 952.8±3 范围内（未调整，防御数字保持蓝色）
+const isBaseDefense = (defense) => Math.abs((defense || 0) - NORMALIZE_BASE_DEF) <= 3;
+
 // 怪物实际防御系数 C = 794 / (794 + def)
 const getDefenseCoefficient = (defense) => {
     return 794 / (794 + (defense || 0));
@@ -80,12 +83,13 @@ const getRelativeFactor = (defense) => {
     return getDefenseCoefficient(defense) / NORMALIZE_U;
 };
 
-// 归一后血量 = 原血量 / R（对所有防御值生效）
+// 归一后血量 = 原血量 / R（对所有防御值生效；基准防御直接返回原血量，避免浮点误差）
 const getAdjustedHp = (monster) => {
     const rawHp = monster.hp || 0;
     if (!normalizeMode) return rawHp;
-    const relative = getRelativeFactor(monster.defense || 0);
-    return rawHp / relative;
+    const def = monster.defense || 0;
+    if (isBaseDefense(def)) return rawHp;
+    return rawHp / getRelativeFactor(def);
 };
 
 // 归一后防御：所有怪物统一显示 953
@@ -93,9 +97,6 @@ const getAdjustedDef = (monster) => {
     if (!normalizeMode) return monster.defense || 0;
     return NORMALIZED_DEF_DISPLAY;
 };
-
-// 原防御是否在基准 952.8±3 范围内（未调整，防御数字保持蓝色）
-const isBaseDefense = (defense) => Math.abs((defense || 0) - NORMALIZE_BASE_DEF) <= 3;
 
 const getChartTitle = (baseTitle) => {
     return normalizeMode ? `${baseTitle}（低防血量归一）` : baseTitle;
@@ -185,7 +186,7 @@ const renderNormalizeToggle = () => {
         contentEl.appendChild(panelEl);
     }
 
-    // ---- 低防血量归一 ----
+    // ---- 血量归一 ----
     let normalizeEl = document.getElementById("normalizeToggle");
     if (!normalizeEl) {
         normalizeEl = create("div", {
@@ -200,7 +201,7 @@ const renderNormalizeToggle = () => {
                 userSelect: "none",
             },
             children: [
-                create("span", { text: "低防血量归一", style: { fontWeight: "normal" } }),
+                create("span", { text: "血量归一", style: { fontWeight: "normal" } }),
                 create("input", {
                     attrs: { type: "checkbox" },
                     style: { cursor: "pointer", width: "20px", height: "20px" },
