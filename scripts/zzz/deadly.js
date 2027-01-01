@@ -64,6 +64,24 @@ const setSchedule = (index) => {
     render();
 };
 
+// ---- 防御值校正表 ----
+// 原始 JSON 中的 defense 为保留整数，实际应为保留一位小数。
+// 运营者若遇到新的防御值，只需在此表中追加一行：原始整数 -> 实际小数。
+const DEFENSE_CORRECTION_MAP = {
+    476: 476.4,
+    715: 714.6,
+    953: 952.8,
+    953: 952.8,   // 归一后显示值若被误当原始值传入，也归到基准
+    1588: 1588.0,
+    // 示例：2439: 2439.46,
+};
+
+// 将原始防御值校正为真实一位小数防御值
+const correctDefense = (rawDefense) => {
+    const key = Math.round(rawDefense || 0);
+    return DEFENSE_CORRECTION_MAP[key] ?? (rawDefense || 0);
+};
+
 // ---- 归一化常量 ----
 // 基准防御 952.8，U = 794 / (794 + 952.8) = 5/11 ≈ 0.4545454545...
 const NORMALIZE_BASE_DEF = 952.8;
@@ -83,11 +101,11 @@ const getRelativeFactor = (defense) => {
     return getDefenseCoefficient(defense) / NORMALIZE_U;
 };
 
-// 归一后血量 = 原血量 / R（对所有防御值生效；基准防御直接返回原血量，避免浮点误差）
+// 归一后血量 = 原血量 / R（基准防御直接返回原血量，避免浮点误差）
 const getAdjustedHp = (monster) => {
     const rawHp = monster.hp || 0;
     if (!normalizeMode) return rawHp;
-    const def = monster.defense || 0;
+    const def = correctDefense(monster.defense || 0);
     if (isBaseDefense(def)) return rawHp;
     return rawHp / getRelativeFactor(def);
 };
@@ -99,7 +117,7 @@ const getAdjustedDef = (monster) => {
 };
 
 const getChartTitle = (baseTitle) => {
-    return normalizeMode ? `${baseTitle}（低防血量归一）` : baseTitle;
+    return normalizeMode ? `${baseTitle}（血量归一）` : baseTitle;
 };
 
 const parseVersion = (label) => {
@@ -355,8 +373,8 @@ const renderMonsterCard = (monster, stageLevel, multiplier = 8.74) => {
     const hp = Math.round(getAdjustedHp(monster) * (monster.hp_ratio_sum ?? 1) * multiplier);
     const def = Math.round(getAdjustedDef(monster));
     const stun = Math.round(monster.stun || 0);
-    // 归一模式且原防御不在 952.8±3 范围内才显示绿色
-    const defColor = (normalizeMode && !isBaseDefense(monster.defense || 0)) ? "#4CAF50" : "#2545ba";
+    // 归一模式且原防御（校正后）不在 952.8±3 范围内才显示绿色
+    const defColor = (normalizeMode && !isBaseDefense(correctDefense(monster.defense || 0))) ? "#4CAF50" : "#2545ba";
     const img = image(imagePath, "monicon hasimg", monster.name);
     img.style.height = "180px";
     img.style.width = "auto";
@@ -1058,8 +1076,8 @@ const renderAppearanceCard = (monsterName, records) => {
     const lastHp = records[records.length - 1]?.hp ?? 0;
     const totalCount = records.reduce((sum, r) => sum + r.count, 0);
     const def = records[records.length - 1]?.defense ?? info.defense ?? 476;
-    // 用 monstersData 里的原始防御判断是否基准防御
-    const rawDef = info.defense ?? 476;
+    // 用 monstersData 里的原始防御（校正后）判断是否基准防御
+    const rawDef = correctDefense(info.defense ?? 476);
     const defColor = (normalizeMode && !isBaseDefense(rawDef)) ? "#4CAF50" : "#2545ba";
     const abnormalValue = Math.round((info.stun || 0) * 1.1);
 
