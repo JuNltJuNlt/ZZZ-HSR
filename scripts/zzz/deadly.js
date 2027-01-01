@@ -65,14 +65,14 @@ const setSchedule = (index) => {
 };
 
 // ---- 归一化常量 ----
-// U = 794 / (794 + 476) ≈ 0.4545454545...
-const NORMALIZE_U = 794 / (794 + 476);
-const NORMALIZE_BASE_DEF = 794;
+// 基准防御 952.8，U = 794 / (794 + 952.8) = 5/11 ≈ 0.4545454545...
+const NORMALIZE_BASE_DEF = 952.8;
+const NORMALIZE_U = 794 / (794 + NORMALIZE_BASE_DEF);
 const NORMALIZED_DEF_DISPLAY = 953; // 归一后统一显示的防御（952.8 取整）
 
 // 怪物实际防御系数 C = 794 / (794 + def)
 const getDefenseCoefficient = (defense) => {
-    return NORMALIZE_BASE_DEF / (NORMALIZE_BASE_DEF + (defense || 0));
+    return 794 / (794 + (defense || 0));
 };
 
 // 相对值 R = C / U
@@ -93,6 +93,9 @@ const getAdjustedDef = (monster) => {
     if (!normalizeMode) return monster.defense || 0;
     return NORMALIZED_DEF_DISPLAY;
 };
+
+// 原防御是否在基准 952.8±3 范围内（未调整，防御数字保持蓝色）
+const isBaseDefense = (defense) => Math.abs((defense || 0) - NORMALIZE_BASE_DEF) <= 3;
 
 const getChartTitle = (baseTitle) => {
     return normalizeMode ? `${baseTitle}（低防血量归一）` : baseTitle;
@@ -351,7 +354,8 @@ const renderMonsterCard = (monster, stageLevel, multiplier = 8.74) => {
     const hp = Math.round(getAdjustedHp(monster) * (monster.hp_ratio_sum ?? 1) * multiplier);
     const def = Math.round(getAdjustedDef(monster));
     const stun = Math.round(monster.stun || 0);
-    const defColor = normalizeMode ? "#4CAF50" : "#2545ba";
+    // 归一模式且原防御不在 952.8±3 范围内才显示绿色
+    const defColor = (normalizeMode && !isBaseDefense(monster.defense || 0)) ? "#4CAF50" : "#2545ba";
     const img = image(imagePath, "monicon hasimg", monster.name);
     img.style.height = "180px";
     img.style.width = "auto";
@@ -1053,8 +1057,10 @@ const renderAppearanceCard = (monsterName, records) => {
     const lastHp = records[records.length - 1]?.hp ?? 0;
     const totalCount = records.reduce((sum, r) => sum + r.count, 0);
     const def = records[records.length - 1]?.defense ?? info.defense ?? 476;
+    // 用 monstersData 里的原始防御判断是否基准防御
+    const rawDef = info.defense ?? 476;
+    const defColor = (normalizeMode && !isBaseDefense(rawDef)) ? "#4CAF50" : "#2545ba";
     const abnormalValue = Math.round((info.stun || 0) * 1.1);
-    const defColor = normalizeMode ? "#4CAF50" : "#2545ba";
 
     const img = image(imagePath, "monicon hasimg", monsterName);
     img.style.height = "180px";
